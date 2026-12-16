@@ -52,6 +52,8 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 03:12 UTC · Registered check task-T00 passed, receipt 20261216T031206766Z-task-T00-812bda. Plans and gate exercised. Only downstream production can supply real release artifacts.
 
+- [x] 03:38 UTC · T04 control passed on a private archive copy outside the tree. Replacing only the retail builder there with an empty function rejected the missing mesh output, exit 1. After the worker wave, corrected one direction in the guide. A camera facing −X has +Y to its right. No layout value or API changed.
+
 ## 9. Surprises and discoveries
 
 A high viewing angle clears the gate. Keep flight near the center and well above 7.6 m at the entrance.
