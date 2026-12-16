@@ -1,7 +1,7 @@
 ---
 id: T00-foundation
 title: Foundation and common clock
-status: ready
+status: in-progress
 depends_on: []
 owns: [scripts/**, kit/**, contracts/**, tests/**, package.json, package-lock.json, toolchain.lock.json]
 reads: [architecture.md, AGENTS.md]
@@ -47,9 +47,12 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 - [x] 2026-12-16 · Scope drafted before production. Toolchain pinned and planning scripts copied.
 - [ ] Complete M1, M2 and acceptance after approval.
 
+- [x] 03:10 UTC · Built and inspected the isolated wok and gate. A first hero framing masked the whole block. Raising the eye to 13.7 m cleared the view. Before registration, the task and gate rejected an incorrectly transcribed plan-tool digest. Matched both scripts to the installed bytes and regenerated that pin. Task and fixture gate passed in 3.3 s.
+- [x] 03:11 UTC · Added checks for native camera and pose motion, decoded film, distributed transitions, audio and release packaging. Full verification awaits production media. Check authoring deadline for this unit is 03:18 UTC. No failed product repairs.
+
 ## 9. Surprises and discoveries
 
-None recorded yet.
+A high viewing angle clears the gate. Keep flight near the center and well above 7.6 m at the entrance.
 
 ## 10. Decision log
 

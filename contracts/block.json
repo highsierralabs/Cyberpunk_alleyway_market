@@ -1,0 +1,206 @@
+{
+  "units": "metres",
+  "axes": "Z up. Street at negative Y. Face toward +Y to see west on the left. X=0 is the middle of the aisle.",
+  "wall_x": 6.5,
+  "curb_y": 0,
+  "club_y": 64,
+  "ground": 0,
+  "gate_y": 1.1,
+  "clearance": {
+    "street_lanes_y": [
+      -4,
+      -8
+    ],
+    "upper_crossings_min_z": 12,
+    "hero_flight": "Keep clear for |x| < 2, y -14 to 14, z 3 through 10. Gate is separately staged at y 1.1, bottom z 4.3, top z 7.6. No other cross-aisle objects below 12 m except people."
+  },
+  "bay": {
+    "max_half_length": 3.35,
+    "x_abs": [
+      3.18,
+      6.39
+    ],
+    "cornice_max": 4.35,
+    "canopy_front": 2.69,
+    "canopy_min_z": 2.45,
+    "counter_x": 3.69,
+    "counter_top": 1,
+    "counter_depth": 0.84,
+    "vendor_x": 4.58,
+    "customer_x": 2.73,
+    "stool_height": 0.62,
+    "stool_offsets_y": [
+      -1.45,
+      0,
+      1.45
+    ]
+  },
+  "bays": [
+    {
+      "id": "W1",
+      "side": -1,
+      "y": 7,
+      "type": "dumplings",
+      "owner": "food"
+    },
+    {
+      "id": "W2",
+      "side": -1,
+      "y": 15,
+      "type": "wok",
+      "owner": "food"
+    },
+    {
+      "id": "W3",
+      "side": -1,
+      "y": 23,
+      "type": "boards",
+      "owner": "retail"
+    },
+    {
+      "id": "W4",
+      "side": -1,
+      "y": 32,
+      "type": "tea",
+      "owner": "food"
+    },
+    {
+      "id": "W5",
+      "side": -1,
+      "y": 41,
+      "type": "noodles",
+      "owner": "food"
+    },
+    {
+      "id": "W6",
+      "side": -1,
+      "y": 50,
+      "type": "motors",
+      "owner": "retail"
+    },
+    {
+      "id": "W7",
+      "side": -1,
+      "y": 58,
+      "type": "grill",
+      "owner": "food"
+    },
+    {
+      "id": "E1",
+      "side": 1,
+      "y": 7,
+      "type": "radios",
+      "owner": "retail"
+    },
+    {
+      "id": "E2",
+      "side": 1,
+      "y": 15,
+      "type": "ramen",
+      "owner": "food"
+    },
+    {
+      "id": "E3",
+      "side": 1,
+      "y": 23,
+      "type": "grill",
+      "owner": "food"
+    },
+    {
+      "id": "E4",
+      "side": 1,
+      "y": 32,
+      "type": "vhs",
+      "owner": "retail"
+    },
+    {
+      "id": "E5",
+      "side": 1,
+      "y": 41,
+      "type": "chips",
+      "owner": "retail"
+    },
+    {
+      "id": "E6",
+      "side": 1,
+      "y": 50,
+      "type": "skewers",
+      "owner": "food"
+    },
+    {
+      "id": "E7",
+      "side": 1,
+      "y": 58,
+      "type": "drinks",
+      "owner": "food"
+    }
+  ],
+  "contacts": {
+    "W2": {
+      "cook": [
+        -4.58,
+        15,
+        0
+      ],
+      "wok_center": [
+        -3.89,
+        15,
+        1.105
+      ],
+      "wok_radius": 0.345,
+      "wok_food_z": 1.16,
+      "utensil": "cast holds ladle, food owns wok and its handle, no customers at center"
+    },
+    "E2": {
+      "diners_y": [
+        13.55,
+        15,
+        16.45
+      ],
+      "bowls_x": 3.48,
+      "bowl_rim_z": 1.135,
+      "utensil": "cast owns sticks and lifted food, food owns bowls, stools and surface food"
+    },
+    "W3": {
+      "component_bins_x": 3.65,
+      "browser_y": 24.5
+    },
+    "E4": {
+      "video_deck_y": 32,
+      "browser_y": 33.8
+    },
+    "group": {
+      "center": [
+        -0.55,
+        37,
+        0
+      ],
+      "radius": 1.05,
+      "umbrella": true
+    },
+    "groups_additional": [
+      [
+        0.65,
+        11
+      ],
+      [
+        -0.65,
+        47
+      ],
+      [
+        1.35,
+        59.6
+      ]
+    ]
+  },
+  "palette": {
+    "shadow": "101933",
+    "steel": "415076",
+    "teal": "19e3d2",
+    "pink": "ff3666",
+    "violet": "9954ff",
+    "warm": "ff9d42",
+    "ivory": "ffe5a8"
+  },
+  "routing": "City owns all pavement, buildings, street fixtures, traffic and club. Food and retail own their own stall shells, menus, lighting and stock. Cast owns all people and held objects. Effects owns weather, entrance gate, projections and ads. Production owns final cameras, lighting and color."
+}
