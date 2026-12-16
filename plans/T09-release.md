@@ -1,7 +1,7 @@
 ---
 id: T09-release
 title: Private release and viewing guide
-status: draft
+status: in-progress
 depends_on: [T08]
 owns: [delivery/**, README.md, docs/BUILD.md, docs/screenshots/**, THIRD_PARTY.md]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -46,6 +46,8 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 2026-12-16 · Scope drafted before production.
 - [ ] Complete M1, M2 and acceptance after approval.
+
+- [x] 05:54 UTC · Two review rounds complete. Packaging deadline 06:19 UTC. Read both showcase templates and the local viewer examples. Use the film itself for pictures. No interface screenshot is applicable to a movie. Preserve reviewed bytes and put local cross-checks in the build guide.
 
 ## 9. Surprises and discoveries
 
