@@ -22,7 +22,7 @@ if(mode==='scene'){
   else {
     mkdirSync('.scratch/check',{recursive:true});
     const p=resolve('.scratch/check/scene-'+process.pid+'.json');
-    blender([resolve(scene),'--python-exit-code','1','-P','tests/scene.py','--',p]);
+    blender(['--disable-autoexec',resolve(scene),'--python-exit-code','1','-P','tests/scene.py','--',p]);
     for(const [id,ok] of Object.entries(JSON.parse(read(p))))check(id,ok);
   }
 }else if(mode==='film'){
@@ -53,7 +53,25 @@ if(mode==='scene'){
       const steps=Array.from({length:23},(_,j)=>delta(s.start-13+j,s.start-12+j));
       return Math.max(...steps)/Math.max(.001,steps.reduce((x,y)=>x+y,0));
     });
-    check('dissolves',ratios.every(x=>x>.001&&x<.32),ratios.map(x=>x.toFixed(3)));
+    // Compare the decoded midpoint with both independently rendered plates. A
+    // smoothly moving shot on its own can pass the temporal-spread test above.
+    const refs=JSON.parse(read('tests/joins.json'));
+    const residual=refs.map(({frame,outgoing,incoming},i)=>{
+      const a=Buffer.from(outgoing,'base64'),b=Buffer.from(incoming,'base64');
+      if(frame!==spec.shots[i+1]?.start||a.length!==576||b.length!==576)return Infinity;
+      let mismatch=0,contrast=0;
+      for(let j=0;j<576;j++){
+        const base=(frame-1)*size+Math.floor(j/32)*800+(j%32)*5;
+        let sum=0;
+        for(let y=0;y<5;y++)for(let x=0;x<5;x++)sum+=frames[base+y*160+x];
+        mismatch+=Math.abs(sum/25-(a[j]+b[j])/2);
+        contrast+=Math.abs(a[j]-b[j]);
+      }
+      return contrast>576*8?mismatch/contrast:Infinity;
+    });
+    console.log('midpoint residual / camera difference',residual.map(x=>x.toFixed(3)));
+    check('dissolves',ratios.every(x=>x>.001&&x<.32)&&residual.length===ratios.length&&
+      residual.every(x=>x<.23),ratios.map(x=>x.toFixed(3)));
     let good=a?.codec_name==='aac'&&a.channels===2&&+a.sample_rate===48000&&Math.abs(+a.duration-90)<.05;
     if(good){
       const pcm=f=>ff('-i',f,'-map','0:a:0','-ar','12000','-ac','2','-f','s16le','-');

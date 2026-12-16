@@ -12,7 +12,7 @@
       -8
     ],
     "upper_crossings_min_z": 12,
-    "hero_flight": "Keep clear for |x| < 2, y -14 to 14, z 3 through 10. Gate is separately staged at y 1.1, bottom z 4.3, top z 7.6. No other cross-aisle objects below 12 m except people."
+    "hero_flight": "Keep clear for |x| < 2, y -14 to 14, z 3 through 10. Gate is separately staged at y 1.1, bottom z 4.3, top z 7.6. The rotating bowl advertisement at y 9.9 reaches into the west edge of this reservation. Keep the camera east of x -1 and above z 6.2 while passing y 8.8 to 11.0. No other cross-aisle objects below 12 m except people."
   },
   "bay": {
     "max_half_length": 3.35,
@@ -166,7 +166,7 @@
       "browser_y": 24.5
     },
     "E4": {
-      "video_deck_y": 32,
+      "video_deck_y": 30.768,
       "browser_y": 33.8
     },
     "group": {

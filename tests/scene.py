@@ -27,7 +27,10 @@ for role,f in zip(roles,[404,605,816]):
     for t in (f,f+13,f+32,f+67,f+115):
         s.frame_set(t)
         samples.append(tuple(observed(o) for o in obs))
-    motion[role]=len(set(samples))
+    # Require independent per-object evidence. One moving arm cannot stand in for the rest.
+    counts=[len(set(series)) for series in zip(*samples)]
+    motion[role]=min(counts,default=0)
+    print('LIMBS',role,len(counts),'minimum distinct observations',motion[role])
 print('ACTION samples',motion)
 out['actions']=all(v>=2 for v in motion.values())
 cam_ok=len(markers)==10 and len({m.camera.name for m in markers})==10

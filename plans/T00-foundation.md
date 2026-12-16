@@ -56,6 +56,10 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 04:29 UTC · Reopened the existing timing case. The first spacing missed a 131-frame freeze in the middle of the second move. Check once per second within each move. The initial hard-join mutation also added 204 frames from a retained timestamp, so reset its timestamps before judging that result.
 
+- [x] 05:48 UTC · Returned to foundation for review findings 2, 3, 5 and 6. A clean archive passed. The original cases missed a partial pose freeze and a substituted outgoing plate during the first join. These are the last two output-path reproductions, twelve counting those above except the unbuildable module fixture. Deadline 06:00 UTC for check edits. No film or scene-byte change planned.
+
+- [x] 05:50 UTC · Review repairs. Corrected the E4 deck reference to 30.768 m and documented the occupied part of the camera corridor by the bowl. Neither field is read for motion or geometry. In the reopened scene the 32 poses passing y 8.8–11 had minimum x 0.124 and minimum z 6.966. No camera intersects that projection. Kept the deck to one side of the seller to reveal both hands. Task-T00 20261216T054946150Z-task-T00-5377aa and integrated task-T08 20261216T054949508Z-task-T08-29936e passed after the changes.
+
 ## 9. Surprises and discoveries
 
 A high viewing angle clears the gate. Keep flight near the center and well above 7.6 m at the entrance.
@@ -90,4 +94,13 @@ All planted faults used throwaway copies outside the repository. Controls ran fi
 | R6 audible program | Preserve the AAC stream and encode silence | stereo | Exit 1 on audio only | Listener judgement |
 | R7 integrity | Alter one scene hash in an isolated media package with local guide fixtures | bundle | Passed first and rejected only the scene afterwards, exit 1 | Accuracy of text and final links |
 
-The media and scene controls were the first integrated candidate, with the same inspectors as the release. Checked before review. Eleven planted faults including one module fixture. The first timing sample spacing was a check defect, repaired before acceptance. No product repair. Inspection of actual final galleries and guide links remains a release task.
+The first controls used the integrated candidate and inspectors as of T07 before review. Ten output faults plus one build-only module fixture. The first timing sample spacing was a check defect, repaired before acceptance. No product repair. Inspection of actual final galleries and guide links remains a release task.
+
+Two repair reproductions use the polished candidate and disposable copies of the relevant artifacts. This uses the remaining output budget. Both clean controls passed before the reproductions and after the repairs. No extra cases were added.
+
+| Path | Fault | Expected | Observed | Still needs inspection |
+|---|---|---|---|---|
+| R3 partial motion | Leave one of nine cook forearms moving | actions | Old aggregate passed. New per-limb minimum fell from 5 to 1 and failed. All 21 marked limbs had five distinct samples in the clean copy | Coherent gestures and phase separation |
+| R5 missing overlap | Replace a whole dissolve with its moving outgoing camera | dissolves | Spread alone passed. Compared decoded midpoint with two source plates on a 32 × 18 grid. Relative error 0.494 failed against 0.23, clean range 0.044–0.065 | Exact blend curve, matte and artistic effect |
+
+The scene inspection runs with auto-execution explicitly disabled. On the installed Blender, this allowed the saved restricted expressions to evaluate. Sampled drizzle, bubble and scan bar heights and ripple weights all changed. The auto-execution failure flag stayed false. This is a result on 5.2.2 only.
