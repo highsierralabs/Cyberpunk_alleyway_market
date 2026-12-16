@@ -38,7 +38,11 @@ if(mode==='scene'){
       for(let j=0;j<size;j++)total+=Math.abs(frames[f*size+j]-frames[g*size+j]);
       return total/size;
     }
-    const moves=spec.shots.map(s=>delta(s.start+30,s.end-33));
+    // An endpoint pair can miss a long freeze entirely inside a shot.
+    const moves=spec.shots.map(s=>Math.min(...Array.from({length:6},(_,i)=>{
+      const f=s.start-1+24*(i+1);
+      return delta(f,f+24);
+    })));
     check('timing',v?.codec_name==='h264'&&v.width===spec.width&&v.height===spec.height&&v.r_frame_rate==='24/1'&&
       frames.length===spec.frames*size&&moves.every(x=>x>1.2),[frames.length/size,...moves.map(x=>x.toFixed(2))]);
     const live=[1930,1987,2040,2104].map(t=>delta(t,t+41));
