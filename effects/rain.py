@@ -53,11 +53,13 @@ def shower(k):
         for i in range(13):
             y=rng.uniform(-10,3.33) if i<5 else rng.uniform(2.8,62)
             x=rng.uniform(-5.2,5.2) if i<5 else rng.uniform(-2.41,2.41)
+            if -1.25<y<.4: y=1.14+y*.33
             samples.append((x,y,rng.uniform(.56,1.33),rng.uniform(0,tau)))
         polys=[];indices=[]
         def points(t):
             v=[]
             for x,y,r,a in samples:
+                grade=-.115 if y<0 else 0
                 for shift in [0,.18]:
                     u=max(0,min(1,(t-shift)/(1-shift)))
                     radius=r*(.012+.214*sqrt(u))
@@ -66,7 +68,7 @@ def shower(k):
                         angle=n*tau/18+a
                         for side in (-1,1):
                             d=radius+side*w
-                            v.append((x+d*cos(angle),y+d*sin(angle),.009+.0015*side))
+                            v.append((x+d*cos(angle),y+d*sin(angle),grade+.009+.0015*side))
                         p=len(v)-1
                         if n and t==0:
                             polys.append((p-3,p-2,p,p-1));indices.append(int(n%5==2))
@@ -75,7 +77,7 @@ def shower(k):
                     q=max(0,min(1,t*2.65))
                     dx=x+.084*r*cos(angle)*q
                     dy=y+.084*r*sin(angle)*q
-                    h=.241*r*q*(1-q)
+                    h=grade+.241*r*q*(1-q)
                     w=.009*r*(1-q) if t>0 else 0
                     p=len(v)
                     v.extend([(dx-w,dy,.011+h),(dx,dy-w,.011+h),(dx+w,dy,.011+h),(dx,dy,.011+h+w*2.6)])

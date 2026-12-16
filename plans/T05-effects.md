@@ -52,6 +52,10 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 - [x] 03:20 UTC · Inspected the gate from street and high views, close jellyfish and VHS projections, plus ground weather at 1975. Replaced reverse-facing ghost lettering with a turquoise raster. Replaced restricted abs() with the native simple expression fabs(). Preview reported zero invalid drivers.
 - [x] 03:20 UTC · task-T05 passed, 694 new objects, 20261216T032013481Z-task-T05-5776d7. Animated holds verified in isolation only.
 
+- [x] T01 supplied actual road grade at −0.117 m. Seat splash rings on roadway and keep clear of the sloped ramp.
+
+- [x] 03:21 UTC · Lowered roadway wave groups by 0.115 m and excluded the ramp. Passed 20261216T032125530Z-task-T05-0260e5. Final contact judged during integration.
+
 ## 9. Surprises and discoveries
 
 Blender accepted the scene but rejected abs in a restricted driver. The console and a driver validity check exposed it. Animated rings now resolve in a clean process.
