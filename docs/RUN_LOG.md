@@ -1,0 +1,108 @@
+# Run log for Cyberpunk_alleyway_market
+
+This is the orchestrator’s record of the go-codex-go run. Read the [design](../architecture.md) and [plan index](../plans/README.md) after this file. Clock entries use UTC.
+
+## Kickoff
+
+| Item | Record |
+|---|---|
+| Started | 2026-12-16 02:43:38 UTC, 15 December 18:43:38 Pacific |
+| Mode | Full as requested for a multi-department animation. Observe-mode evidence harness enabled. |
+| Main session model | Codex, GPT-6 family. Exact runtime variant and effort unreported. |
+| Subagent models | No workers yet. Session default planned. |
+| Review count | One discovery, confirmation after changes and a blocker-only reserve. Claude Code probe exited 0, verified true, reported `claude-opus-5-5`, response “ok”. No round used. |
+| Ceiling | None named. No paid services or purchases authorized beyond existing allowances. |
+| Usage at start | Codex account limit tool, 6% used in the 10,080-minute window, reset at 2026-12-21 23:36:18 UTC. |
+| Meter | Account-wide Codex usage including other work. Claude allowance separate. No dollar meter. |
+| Delivery | [Private origin](https://github.com/highsierralabs/Cyberpunk_alleyway_market), created under the verified owner and checked PRIVATE. First push follows approval. |
+
+**The brief, word for word**
+
+> $go-codex-go Use Blender and make a detailed animated cyberpunk outdoor food market in an alleyway between two tall buildings. The length of a block. One end opens to a street with traffic, a holographic sign over the entrance to the market. At the other end a synthwave nightclub, the muffled drone of the music through its walls. Small food stalls with cooks standing over steaming cooktops, alongside merchants selling bins of spare parts for electronics and computers. A stand selling vintage vhs players and tapes. Patrons stand looking over stalls, seated at food bars eating, a few groups gathered here and there. Neon lights, hologram advertisements, saturated colors against a dark and brooding atmosphere. A constant light rain falls. Pixel textures and low poly topography.
+>
+> Build a selection of shots (min 7 distinct shots, target 10 if the variety is maintained). From those build a showcase video with publicly available audio; a light rain, the murmer of people, food cooking, traffic noise from the end of the alley way, the drone of the nightclub. Each shot should be 8 seconds, the camera pans, zooms in and out, circles around, with it closing on a zoom out to the hero shot that holds for 10 seconds.
+>
+> Be ambitious. Make it animated, detailed and dense.
+>
+> Full mode. Use the evidence harness. Use the workspace git_governance. You can use any tools, assets, ect. from the Cyberpunk_apartment repo. Folder: Cyberpunk_alleyway_market
+
+**Opening questions and answers**
+
+1. How should I deliver Cyberpunk_alleyway_market? Both options include the editable Blender scene, finished MP4, local milestone commits and annotated tags, parallel Codex workers, the evidence harness, and Claude Opus 5.5 review of selected project files through Anthropic.
+   - Local only, with no remote or push (Recommended)
+   - Create a private GitHub repo and push milestones and release tags
+   - **Answer** “Create a private GitHub repo and push milestones and release tags”
+2. Which visual direction should guide the ten 8-second moves and final 10-second hold? Both keep the rain, pixel textures, low-poly geometry, neon, and location-based sound.
+   - Street-level noir, with warm food stalls, deep blue shadows and a violet club. End looking down the whole alley from above the entrance (Recommended)
+   - Arcade maximalism, with bolder animated ads, dense signage and a brighter crowd. End looking back from the club toward traffic
+   - **Answer** “Street-level noir, with warm food stalls, deep blue shadows and a violet club. End looking down the whole alley from above the entrance (Recommended)”
+
+## Design approval
+
+| Design | Tag | Approved | The operator's words |
+|---|---|---|---|
+| 1 | Pending | | |
+
+## Clock
+
+- 02:43:38 UTC · Kickoff · 0 active minutes · 6% at first reading.
+- 02:48:40 UTC · Opening answers received, rendering trial complete · 5.0 active minutes · 7%.
+- 02:49:51 UTC · Private origin verified, tracking policy and hooks committed · 6.2 active minutes · 7%.
+
+**Waits on the operator**
+
+Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
+
+## Design changes
+
+| Id | Raised | Agreed item | What | State | Design tag after |
+|---|---|---|---|---|---|
+
+## Reviews
+
+| Round | When | What was reviewed | Reviewer | Model as reported | Findings | Confirmed | Fixed in |
+|---|---|---|---|---|---|---|---|
+
+## Decisions made for the operator
+
+| Date | Decision | Where it is recorded |
+|---|---|---|
+| 2026-12-16 | The apartment permission refers to the available plural folder. Use only its construction helpers, techniques and credited sources as needed. | Design §9 |
+
+## Incidents
+
+| Id | When | What happened | What it cost | How it stands |
+|---|---|---|---|---|
+| I-01 | 02:49:51 UTC | An inline shell command to write this log was rejected before execution. No specific cause was returned. | One failed invocation. No file was written. | Used a direct text patch for the log. |
+
+## Resumptions
+
+| When | By | From what state |
+|---|---|---|
+
+## Closeout
+
+| | |
+|---|---|
+| How the run ended | complete; complete with limits the operator approved (their DC ids); or stopped (blocked, or at the ceiling), with each commitment not met and the last commit that passed the gate, or "no commit has passed the gate" |
+| Closeout written | YYYY-MM-DD HH:MM, from the clock as this row is written. The release comes after this commit, so no finish time is written here: the tag and the push carry their own, and the closing report gives the finish as read then |
+| Active time | minutes used against the ceiling, and the idle waits on the operator taken out |
+| Review | rounds used of the count; findings counted once: there from the start, regressions of a repair, repairs that were incomplete, faults in checks |
+| Release tag | `cyberpunk-alleyway-market-v1.0.0`, or none for a run that stopped |
+| Gate | the command and its result over the release candidate: the commit this closeout follows, with the product and the release file in place. It runs again over the closeout commit before the tag, and the closing report gives that result. For a run that stopped: the last gate result and its commit, or "no gate has passed"; there is no candidate, no further run and no tag |
+| Release checks | each check the design lists outside the gate, by its command, and its result over the release candidate; run again before the tag like the gate |
+| Evidence assessment | with the evidence harness only: the assessment's id and decision. Observe mode: it authorized nothing |
+| Usage at finish | the figure, where it was read and what it covers; a partial figure is called partial |
+| Build cost | the headline figures (elapsed and active time, API responses, output tokens, the metered cost or "not metered") and when they were taken; the tables are in `docs/BUILD.md`, "Build cost". A run that stopped before the release task gives the whole of it here |
+| Tools installed on the machine | |
+
+**Design drift** (`git diff cyberpunk-alleyway-market-design-1 -- architecture.md`): the approved changes by
+their DC id, and the starting values that moved.
+
+**Verified, and how.**
+
+**Not verified, and why.**
+
+**Unfinished or uncertain.** Each with what would settle it.
+
+**Waiting on the operator.**
