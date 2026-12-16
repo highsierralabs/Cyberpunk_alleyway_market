@@ -1,7 +1,7 @@
 ---
 id: T07-production
 title: Direction, assembly and motion picture
-status: draft
+status: in-progress
 depends_on: [T01, T02, T03, T04, T05, T06]
 owns: [production/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -46,6 +46,8 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 2026-12-16 · Scope drafted before production.
 - [ ] Complete M1, M2 and acceptance after approval.
+
+- [x] 03:38 UTC · Accepted all dependencies. Rough staging covered 30 sample views. Corrected dining profile, VHS screen width and umbrella bounce in studies. Production render deadline 06:15 UTC. Check-only target 10 minutes for this stage.
 
 ## 9. Surprises and discoveries
 
