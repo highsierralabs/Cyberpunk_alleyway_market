@@ -10,7 +10,7 @@ Work in PowerShell from this repository. Only the orchestrator edits this guide,
 
 ### Build commands
 
-[O] Fixture, ownership, module previews, tasks T00–T06, runner status and foundation gate tested. [O] Production build, separate scene inspection and timing rehearsal tested. [I] Final edit and packaging await the plates. Use `contracts/README.md` for exact interfaces.
+[O] Fixture, ownership, module previews, tasks T00–T06, runner status and foundation gate tested. [O] Production build, separate scene inspection and timing rehearsal tested. [O] Full output came from `blender.exe -b --factory-startup ".scratch/T07/Mercury Lane.blend" --python-exit-code 1 -P production/render.py -- full`, then `node production/edit.mjs`. Run with the installed executable below. For a small contact sheet source use `study` in place of `full`. The editor checks the scene and queue against each other. [I] Delivery awaits packaging. Use `contracts/README.md` for exact interfaces.
 
 - `node scripts/build.mjs fixture` for a minimal render, `node scripts/build.mjs preview T02` for a food view and `node scripts/build.mjs production` for integration.
 - `node scripts/task.mjs T00` checks one plan. Once registered, use `node scripts/gcg-evidence.mjs run task-T00` or your own ID. Never write evidence records by hand.
