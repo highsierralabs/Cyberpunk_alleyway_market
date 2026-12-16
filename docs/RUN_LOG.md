@@ -58,6 +58,8 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 03:07:15 UTC · Recorded design 1 approval with dissolves · 13.7 active minutes · 7%.
 
+- 03:12:30 UTC · Foundation frozen, preview fixture checked, evidence contract registered and departments reconciled · 19.0 active minutes · 7%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
@@ -85,6 +87,8 @@ Approval requested about 02:56:30 UTC. After checking the evidence reference, wo
 | Id | When | What happened | What it cost | How it stands |
 |---|---|---|---|---|
 | I-01 | 02:49:51 UTC | An inline shell command to write this log was rejected before execution. No specific cause was returned. | One failed invocation. No file was written. | Used a direct text patch for the log. |
+
+| I-02 | 03:10:14 UTC | A transcribed plan-tool digest failed the new pin check. | Two failed pre-registration commands, under a minute. | Matched both files to their installed sources and generated the correct lock value. Task and gate passed. |
 
 ## Resumptions
 

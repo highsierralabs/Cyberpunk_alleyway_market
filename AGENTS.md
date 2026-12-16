@@ -8,7 +8,9 @@ Work in PowerShell from this repository. Only the orchestrator edits this guide,
 
 [O] `npm install --ignore-scripts --offline --no-audit --no-fund` resolves the empty dependency set. Inspect `git status -sb`. The ownership check is `node scripts/plans-check.mjs --unowned`.
 
-### T00 creates these commands [I]
+### Build commands
+
+[O] Fixture, ownership, T00 task, runner status and gate tested. [I] Module previews, production and media commands await their departments. Use `contracts/README.md` for exact interfaces.
 
 - `node scripts/build.mjs fixture` for a minimal render, `node scripts/build.mjs preview T02` for a food view and `node scripts/build.mjs production` for integration.
 - `node scripts/task.mjs T00` checks one plan. Once registered, use `node scripts/gcg-evidence.mjs run task-T00` or your own ID. Never write evidence records by hand.
@@ -20,7 +22,7 @@ Full go-codex-go with a single orchestrator, disjoint workers, a fresh productio
 
 ## Blender and Python
 
-[O] Blender 5.2.2 LTS ships Python 3.13.13. Run `& "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P <file>`. The binary is outside PATH. Use absolute scratch outputs calculated from the script. A separate factory-startup process ran Cycles with OptiX and denoising on the RTX 4070 SUPER. [N] Look up shader nodes by type and use the compositing node group for glare. [I] Batch static geometry, avoid large per-frame Python callbacks and keep all saved animation native. Inspect API values in the installed runtime. Use the shared placement data for counter and hand contacts.
+[O] Blender 5.2.2 LTS ships Python 3.13.13. Run `& "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P <file>`. The binary is outside PATH. Use absolute scratch outputs calculated from the script. The framing proxy showed that a low view behind the gate hides the block. Start the final wide view high enough to see over the projection. A separate factory-startup process ran Cycles with OptiX and denoising on the RTX 4070 SUPER. [N] Look up shader nodes by type and use the compositing node group for glare. [I] Batch static geometry, avoid large per-frame Python callbacks and keep all saved animation native. Inspect API values in the installed runtime. Use the shared placement data for counter and hand contacts.
 
 ## Media
 

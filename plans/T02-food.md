@@ -1,7 +1,7 @@
 ---
 id: T02-food
 title: Kitchens under canvas
-status: draft
+status: ready
 depends_on: [T00]
 owns: [food/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

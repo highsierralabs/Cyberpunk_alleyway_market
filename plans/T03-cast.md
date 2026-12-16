@@ -1,7 +1,7 @@
 ---
 id: T03-cast
 title: Vendors, diners and a crowd
-status: draft
+status: ready
 depends_on: [T00]
 owns: [cast/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

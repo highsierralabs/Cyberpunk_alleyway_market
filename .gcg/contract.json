@@ -1,0 +1,572 @@
+{
+  "schema": "gcg-contract/1",
+  "requirements": {
+    "source": "architecture.md"
+  },
+  "inputs": {
+    "all": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**",
+        "cast/**",
+        "food/**",
+        "retail/**",
+        "effects/**",
+        "production/**",
+        "sound/**",
+        "scripts/inspect.mjs",
+        "tests/**",
+        "scripts/gate.mjs",
+        "plans/**",
+        "delivery/**",
+        "docs/BUILD.md",
+        "docs/screenshots/**",
+        "THIRD_PARTY.md",
+        "README.md"
+      ]
+    },
+    "scene": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**",
+        "cast/**",
+        "food/**",
+        "retail/**",
+        "effects/**",
+        "production/**",
+        "scripts/inspect.mjs",
+        "tests/scene.py"
+      ]
+    },
+    "film": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**",
+        "cast/**",
+        "food/**",
+        "retail/**",
+        "effects/**",
+        "production/**",
+        "scripts/inspect.mjs",
+        "sound/**"
+      ]
+    },
+    "package": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "scripts/inspect.mjs",
+        "sound/**",
+        "delivery/**",
+        "docs/BUILD.md",
+        "README.md",
+        "docs/screenshots/**",
+        "THIRD_PARTY.md"
+      ]
+    },
+    "T00": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**"
+      ]
+    },
+    "T01": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**"
+      ]
+    },
+    "T02": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "food/**"
+      ]
+    },
+    "T03": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "cast/**"
+      ]
+    },
+    "T04": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "retail/**"
+      ]
+    },
+    "T05": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "effects/**"
+      ]
+    },
+    "T06": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "sound/**"
+      ]
+    },
+    "T07": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**",
+        "cast/**",
+        "food/**",
+        "retail/**",
+        "effects/**",
+        "production/**",
+        "scripts/inspect.mjs",
+        "sound/**",
+        "tests/**"
+      ]
+    },
+    "T08": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "city/**",
+        "cast/**",
+        "food/**",
+        "retail/**",
+        "effects/**",
+        "production/**",
+        "scripts/inspect.mjs",
+        "sound/**",
+        "tests/**"
+      ]
+    },
+    "T09": {
+      "include": [
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "toolchain.lock.json",
+        "package*.json",
+        "kit/**",
+        "contracts/**",
+        "scripts/inspect.mjs",
+        "sound/**",
+        "delivery/**",
+        "docs/BUILD.md",
+        "README.md",
+        "docs/screenshots/**",
+        "THIRD_PARTY.md"
+      ]
+    }
+  },
+  "checks": {
+    "gate": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/gate.mjs"
+      ],
+      "timeout_s": 600,
+      "inputs": [
+        "all"
+      ],
+      "subject": "source"
+    },
+    "task-T00": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T00"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T00"
+      ],
+      "subject": "source"
+    },
+    "task-T01": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T01"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T01"
+      ],
+      "subject": "source"
+    },
+    "task-T02": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T02"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T02"
+      ],
+      "subject": "source"
+    },
+    "task-T03": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T03"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T03"
+      ],
+      "subject": "source"
+    },
+    "task-T04": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T04"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T04"
+      ],
+      "subject": "source"
+    },
+    "task-T05": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T05"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T05"
+      ],
+      "subject": "source"
+    },
+    "task-T06": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T06"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T06"
+      ],
+      "subject": "source"
+    },
+    "task-T07": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T07"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T07"
+      ],
+      "subject": "source"
+    },
+    "task-T08": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T08"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T08"
+      ],
+      "subject": "source"
+    },
+    "task-T09": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T09"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "T09"
+      ],
+      "subject": "source"
+    },
+    "scene": {
+      "adapter": "result",
+      "run": [
+        "node",
+        "scripts/inspect.mjs",
+        "scene"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "scene"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.blend",
+      "policy": {
+        "required_cases": [
+          "reopen",
+          "actions",
+          "cameras"
+        ]
+      }
+    },
+    "film": {
+      "adapter": "result",
+      "run": [
+        "node",
+        "scripts/inspect.mjs",
+        "film"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "film"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.mp4",
+      "policy": {
+        "required_cases": [
+          "motion",
+          "timing",
+          "dissolves",
+          "stereo"
+        ]
+      }
+    },
+    "package": {
+      "adapter": "result",
+      "run": [
+        "node",
+        "scripts/inspect.mjs",
+        "package"
+      ],
+      "timeout_s": 590,
+      "inputs": [
+        "package"
+      ],
+      "subject": "source",
+      "policy": {
+        "required_cases": [
+          "bundle"
+        ]
+      }
+    }
+  },
+  "obligations": {
+    "gate": {
+      "requirement": null,
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "gate",
+      "subject": "source"
+    },
+    "reopen": {
+      "requirement": "R7",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "scene",
+      "cases": [
+        "reopen"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.blend",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "actions": {
+      "requirement": "R3",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "scene",
+      "cases": [
+        "actions"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.blend",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "cameras": {
+      "requirement": "R5",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "scene",
+      "cases": [
+        "cameras"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.blend",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "motion": {
+      "requirement": "R4",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "film",
+      "cases": [
+        "motion"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.mp4",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "timing": {
+      "requirement": "R5",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "film",
+      "cases": [
+        "timing"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.mp4",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "dissolves": {
+      "requirement": "R5",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "film",
+      "cases": [
+        "dissolves"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.mp4",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "stereo": {
+      "requirement": "R6",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "film",
+      "cases": [
+        "stereo"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/Mercury Lane.mp4",
+      "environment": {
+        "platform": "win32"
+      }
+    },
+    "bundle": {
+      "requirement": "R7",
+      "owner": "operator",
+      "evidence": "check",
+      "check": "package",
+      "cases": [
+        "bundle"
+      ],
+      "subject": "source",
+      "environment": {
+        "platform": "win32"
+      }
+    }
+  },
+  "boundaries": {
+    "release": {
+      "requires": [
+        "gate",
+        "reopen",
+        "actions",
+        "cameras",
+        "motion",
+        "timing",
+        "dissolves",
+        "stereo",
+        "bundle"
+      ]
+    }
+  }
+}

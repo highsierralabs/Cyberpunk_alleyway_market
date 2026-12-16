@@ -1,7 +1,7 @@
 ---
 id: T01-city
 title: The block, cross street and club
-status: draft
+status: ready
 depends_on: [T00]
 owns: [city/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

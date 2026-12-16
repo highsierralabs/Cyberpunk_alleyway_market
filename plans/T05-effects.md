@@ -1,7 +1,7 @@
 ---
 id: T05-effects
 title: Rain and projected light
-status: draft
+status: ready
 depends_on: [T00]
 owns: [effects/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

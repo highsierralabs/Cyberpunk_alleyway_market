@@ -1,7 +1,7 @@
 ---
 id: T06-sound
 title: The market heard from five distances
-status: draft
+status: ready
 depends_on: [T00]
 owns: [sound/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

@@ -1,7 +1,7 @@
 ---
 id: T04-retail
 title: Electronic repair and video exchange
-status: draft
+status: ready
 depends_on: [T00]
 owns: [retail/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
