@@ -68,6 +68,8 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 03:34:11 UTC · T02 worker accepted after own T02 run 20261216T033318923Z-task-T02-2c7311. Ten blocking views and lighting revisions inspected · 40.7 active minutes · 9%.
 
+- 03:38:35 UTC · T01 and T03 workers finished at 03:35. Accepted after checks 20261216T033757587Z-task-T01-ead9b5 and 20261216T033800902Z-task-T03-335400. Starting T07 with a 06:15 UTC render deadline · 45.1 active minutes · 9%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
