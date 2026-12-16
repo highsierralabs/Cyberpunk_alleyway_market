@@ -1,7 +1,7 @@
 ---
 id: T00-foundation
 title: Foundation and common clock
-status: draft
+status: ready
 depends_on: []
 owns: [scripts/**, kit/**, contracts/**, tests/**, package.json, package-lock.json, toolchain.lock.json]
 reads: [architecture.md, AGENTS.md]
@@ -28,7 +28,7 @@ Define the shared spatial and timing interfaces in `contracts/block.json` and `c
 
 ## 5. Plan of work
 
-M1 · Freeze the spatial contract. Mark opposite curbs, projection volume, service bays, customer and vendor hands, sight lines, stool heights and weather exclusions. Show the hardest food handoff and last camera path with a proxy render. Provide shared material, shape, batching, camera, loop and label helpers. Credit any adapted apartment kit code.
+M1 · Freeze the spatial contract. Mark opposite curbs, projection volume, service bays, customer and vendor hands, sight lines, half-second dissolve handles, stool heights and weather exclusions. Show the hardest food handoff and last camera path with a proxy render. Provide shared material, shape, batching, camera, loop and label helpers. Credit any adapted apartment kit code.
 
 M2 · Add isolated preview and task commands, the wave gate and artifact checks. Separate input sets, keep qualification text, and exercise a good and a broken fixture. Register scene, film, package, gate and each task with the orchestrator. Prove all cases can fail by integration.
 

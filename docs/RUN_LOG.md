@@ -41,9 +41,13 @@ This is the orchestrator’s record of the go-codex-go run. Read the [design](..
 
 | Design | Tag | Approved | The operator's words |
 |---|---|---|---|
-| 1 | Pending | | |
+| 1 | `cyberpunk-alleyway-market-design-1` | 2026-12-16 03:06:33 UTC, first reading on return | “One rider, §5. Quality and budgets, the scene cuts should be dissolves not hard cuts. Design ratified. Proceed.” |
+
+Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 ## Clock
+
+- All times through approval refer to 16 December UTC.
 
 - 02:43:38 UTC · Kickoff · 0 active minutes · 6% at first reading.
 - 02:48:40 UTC · Opening answers received, rendering trial complete · 5.0 active minutes · 7%.
@@ -52,9 +56,13 @@ This is the orchestrator’s record of the go-codex-go run. Read the [design](..
 - 02:53:40 UTC · Architecture drafted · 10.0 active minutes · 7%.
 - 02:56:07 UTC · Ten-plan ownership check passed · 12.5 active minutes · 7%.
 
+- 03:07:15 UTC · Recorded design 1 approval with dissolves · 13.7 active minutes · 7%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
+
+Approval requested about 02:56:30 UTC. After checking the evidence reference, work was idle from about 02:56:40 to 03:06:33 UTC. Deducted 9 minutes 53 seconds.
 
 ## Design changes
 

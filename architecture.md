@@ -2,7 +2,7 @@
 
 A rainy night market in a single, continuous Blender set. The camera moves from a busy crossing past hand-painted counters and backlit tape shelves to the bass leaking through a club door. A luminous moth above the entrance ties the final view to the opening.
 
-Status: design 1, put to the operator for approval, not yet approved
+Status: approved by the operator, 2026-12-15 Pacific, tag cyberpunk-alleyway-market-design-1
 
 [O] observed here · [N] carried from Cyberpunk_apartments · [W] linked source · [I] proposed or inferred. Production choices below are [I] until tested.
 
@@ -22,7 +22,7 @@ Status: design 1, put to the operator for approval, not yet approved
 | R2 | Cooks work at steaming cooktops. Show food counters, merchants with bins of recognizable computer and electronic spares, and a vintage stall with VHS players and tapes. |
 | R3 | Show animated patrons browsing and eating at a bar, people gathered in groups and cooks handling food. Make gestures and props readable in the shot. |
 | R4 | Street-level noir combines warm pools of stall light, deep blue shadows, wet reflections, saturated neon, animated holographic ads, constant light rain, pixel textures and low-poly forms. |
-| R5 | At least seven distinct eight-second shots, aiming for ten while each offers a different view. Include pans, arcs and zooms both ways. Finish by pulling out to look down the block from above the entrance, then hold that camera for ten more seconds with life continuing. |
+| R5 | At least seven distinct eight-second shots, aiming for ten while each offers a different view. Join shots with dissolves. Include pans, arcs and zooms both ways. Finish by pulling out to look down the block from above the entrance, then hold that camera for ten more seconds with life continuing. |
 | R6 | The film uses credited, publicly available sound for light rain, murmurs, cooking, passing traffic and muffled club music, changing perspective with the camera. |
 | R7 | The MP4 plays offline with sound. The editable Blender file reopens with the shot sequence and motion intact. Include rebuild instructions, credits and gated delivery to the private repository. |
 
@@ -78,7 +78,7 @@ T00 freezes `contracts/block.json` (metres, axes, footprint, bays, sight lines, 
 
 ## 5. Quality and budgets
 
-[I] Aim for 1080p, 24 fps, 48 kHz stereo, 2,160 unique time positions for the proposed cut. Keep the first 1,920 frames for movement and 240 for the hold. Use hard cuts and sound bridges so no seconds disappear into overlapping edits. Aim for a roughly 65 m block, over a dozen furnished bays, several distinct counters, dozens of people, and two lanes of traffic. Favor asymmetry, specific customer actions, readable faces and shop identities over filling every gap. Preserve a clean middle distance toward the club. Avoid same-phase loops, texture shimmer and blown-out lettering.
+[I] Aim for 1080p, 24 fps, 48 kHz stereo, 2,160 unique time positions for the proposed cut. Keep the first 1,920 frames for movement and 240 for the hold. Use dissolves between all shots. Render a half-second of extra movement on each side of each eight-second boundary for a one-second dissolve centered on that boundary. Keep the full closing hold. Aim for a roughly 65 m block, over a dozen furnished bays, several distinct counters, dozens of people, and two lanes of traffic. Favor asymmetry, specific customer actions, readable faces and shop identities over filling every gap. Preserve a clean middle distance toward the club. Avoid same-phase loops, texture shimmer and blown-out lettering.
 
 Start with modest denoised samples and persistent rendering. Time the busiest frames in final lighting before selecting samples. Render resumable chunks to ignored scratch and retain a local full-resolution master. Target a comfortable margin below 100 MiB per tracked file with compressed native scenes and efficient encoding. If needed use lossless split transport with verified reconstruction to keep the original local deliverables intact. Avoid paid storage. All numerical targets here beyond requested timings are adjustable.
 
@@ -92,7 +92,7 @@ Start with modest denoised samples and persistent rendering. Time the busiest fr
 | R2 | Manual only. Look at full-resolution cook, electronics and tape views with their surrounding frames. No receipt. | The cooktop, specific spare parts and VHS decks and tapes must read as such without the guide. |
 | R3 | Blender case on the shipped scene samples independent changes in cast pose over time. | Check decoded gesture sequences for recognizable eating, cooking, browsing, groups and hand contacts. Transforms alone cannot show this. |
 | R4 | Film case decodes pixels during the parked camera hold and checks for moving detail above compression noise. | Inspect scene-wide rain, texture scale, wet reflections, luminous ads, legibility and motion at desktop and phone-like sizes. |
-| R5 | Scene case samples camera assignment, pose and lens over the timeline. Film case reads duration, frame count and representative decoded pictures across each move. | Check shot variety, smoothness, framing, absence of occlusion and pullback to the specified view. Compare against a deliberately frozen copy. |
+| R5 | Scene case samples camera assignment, pose and lens over the timeline. Film case reads duration, frame count and representative decoded pictures across each move and every dissolve midpoint. | Inspect transition strips for blended views on all nine joins. Check shot variety, smoothness, framing, absence of occlusion and pullback to the specified view. Compare against a deliberately frozen copy. |
 | R6 | Audio case decodes the muxed track and compares it with the timed master, checking channels, level and continuity. Source verification covers all five stems. | Inspect stem cues, filtering and mix balance. No human listening test or speaker-specific claim. |
 | R7 | Reopen the delivery scene in clean Blender and check for missing media. Decode the actual film with FFmpeg. Check package hashes, docs links, gate and private remote state. | A fresh tester uses a separate production copy. Other hosts and players remain untested. |
 
@@ -102,7 +102,7 @@ Full budget per the workflow. At most three cases per commitment plus repair rep
 
 ## 7. What is agreed
 
-Proposed to the operator; not yet approved. Only the following rows require approval to change. Other choices can move with a reason recorded in §9.
+Approved by the operator on 2026-12-15 Pacific (tag `cyberpunk-alleyway-market-design-1`). Only the following rows require approval to change. Other choices can move with a reason recorded in §9.
 
 | Id | Agreed | Where |
 |---|---|---|
@@ -137,7 +137,7 @@ T00 alone → T01–03 in parallel → T04–06 in parallel → T07 → fresh pr
 |---|---|
 | D-01 | Use the offered plural apartment repository as a read-only source of modeling methods and existing field excerpts. Build a new block around a moth motif. The other market repository supplies no assets or code. |
 | D-02 | Render in a separate local Blender process for repeatability and isolation from the interactive session. Choose Cycles for wet reflections after the trial in §2. |
-| D-03 | Choose ten movements and a separate live hold. Cuts use the full eight seconds. No still-frame zooms. |
+| D-03 | Choose ten movements and a separate live hold. The operator ratified dissolves before approval. The edit overlaps extra animated frames to keep the eight-second rhythm. No still-frame zooms. |
 | D-04 | Put sound in the film. The editable scene contains its cameras and movement independent of the edit and external audio files. |
 | D-05 | Use prepared CC0 or public-domain recordings with changing gain and frequency response. Keep the club behind a wall throughout. |
 

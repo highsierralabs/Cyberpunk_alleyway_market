@@ -30,11 +30,11 @@ Consume the shared spatial and timing interfaces in `contracts/block.json` and `
 
 M1 · Assemble the set, stage local and ambient lighting, build native camera paths and cut markers. Block out the high retreat first. Inspect the beginning, middle and end of every move and correct collisions with the responsible owner. Maintain the polish list.
 
-M2 · Benchmark representative frames, render resumable sequences at production settings, mux the soundtrack and save the editable scene. Prepare a separate production copy for the fresh tester. Record hashes and fault results. Rebuild affected ranges after polish or approved repairs.
+M2 · Benchmark representative frames, render resumable sequences at production settings, blend nine one-second cross-dissolves on extra motion handles, mux the soundtrack and save the editable scene. Prepare a separate production copy for the fresh tester. Record hashes and fault results. Rebuild affected ranges after polish or approved repairs.
 
 ## 6. Validation and acceptance
 
-Inspect the actual edit, including the hold at full and reduced size. Confirm marker frames, lens, motion, mix and reopen behavior against R1–R7. Give the orchestrator an unchanged production copy for the tester and path faults.
+Inspect the actual edit, including the hold at full and reduced size. Inspect every midpoint for a blend of the two actual shots. Confirm marker frames, lens, motion, mix and reopen behavior against R1–R7. Give the orchestrator an unchanged production copy for the tester and path faults.
 
 Once registered, require exit 0 from `node scripts/gcg-evidence.mjs run task-T07` and record the receipt. Mark any remaining visual or listening judgements explicitly.
 
