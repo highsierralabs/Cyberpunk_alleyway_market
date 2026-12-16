@@ -10,7 +10,7 @@ task branches are pushed.
 | Setting | Value |
 |---|---|
 | Branch cycle | Direct commits on `main` |
-| Who commits, and when | The orchestrator commits each finished unit at the operator’s standing request through `cyberpunk-alleyway-market-v1.0.0`. Only the orchestrator commits during parallel work. After release, commit only on request. |
+| Who commits, and when | Commit only on the operator’s request. The standing request for milestone commits ends with this release. |
 | Commit unit | One finished plan task or milestone, or one run record. |
 | Id scheme | Use `T05: ` or `T05 M2: ` for plan work and `RUN: ` for the run’s files listed in `plans/README.md`. The commit-msg hook enforces the prefix. |
 | Attribution | Off |

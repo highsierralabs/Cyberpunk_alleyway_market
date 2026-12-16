@@ -1,0 +1,73 @@
+{
+  "schema": "gcg-receipt/1",
+  "runner": "gcg-evidence 0.4.0",
+  "id": "20261216T061812637Z-gate-465125",
+  "kind": "check",
+  "check": "gate",
+  "adapter": "process",
+  "definition_digest": "6c3e868393eb58a9bf9f620ab566e03bde845f7f9f55dc92be2306310aaba12f",
+  "policy_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "contract_digest": "18365021006d8a6d5a3e33c7e6d344664df7ddc82cd95de8a69cacfdd16a2665",
+  "command": [
+    "node",
+    "scripts/gate.mjs"
+  ],
+  "cwd": ".",
+  "termination": {
+    "exit": 0,
+    "signal": null,
+    "timed_out": false,
+    "spawn_error": null
+  },
+  "started": "2026-12-16T06:18:12.637Z",
+  "finished": "2026-12-16T06:18:26.772Z",
+  "duration_ms": 14135,
+  "subject": "source",
+  "artifact": null,
+  "inputs": {
+    "all": {
+      "before": {
+        "digest": "d7a939a34e0b639f89cd5e77d1d22b28bdcaf197cfe98c63d782d2f92f20888c",
+        "files": 86
+      },
+      "after": {
+        "digest": "d7a939a34e0b639f89cd5e77d1d22b28bdcaf197cfe98c63d782d2f92f20888c",
+        "files": 86
+      }
+    }
+  },
+  "inputs_stable": true,
+  "environment": {
+    "requested": {},
+    "observed": {},
+    "runner": {
+      "platform": "win32",
+      "arch": "x64",
+      "node": "v24.14.1"
+    }
+  },
+  "git": {
+    "commit": "4e3c55ea6dc44522a0ed4fcd1c16092b557c8ec0",
+    "dirty": true
+  },
+  "outcome": "pass",
+  "reasons": [
+    "the process exited 0; that is all a \"process\" check establishes"
+  ],
+  "qualifications": [],
+  "output": {
+    "stdout.log": {
+      "sha256": "888b0d6d70e984721d945092a19eb34e879730fb824695372b2adbdeaeb5b17f",
+      "bytes": 651
+    },
+    "stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "inputs.json": {
+      "sha256": "673e705b938dcc151a6622b12cb70194a61faee83b6ff104cf18500a3ffc9ce7",
+      "bytes": 16258
+    }
+  },
+  "scrubbed": 0
+}

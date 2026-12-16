@@ -8,8 +8,8 @@ This is the orchestrator’s record of the go-codex-go run. Read the [design](..
 |---|---|
 | Started | 2026-12-16 02:43:38 UTC, 15 December 18:43:38 Pacific |
 | Mode | Full as requested for a multi-department animation. Observe-mode evidence harness enabled. |
-| Main session model | Codex, GPT-6 family. Exact runtime variant and effort unreported. |
-| Subagent models | The three parallel department workers used inherited session settings. Exact runtime variant unreported. |
+| Main session model | Codex. Build accounting subsequently identified gpt-6.3-astra. Effort unreported. |
+| Subagent models | The three parallel department workers and the later fresh tester used inherited settings. Build accounting identified gpt-6.3-astra for each. |
 | Review count | One discovery, confirmation after changes and a blocker-only reserve. Claude Code probe exited 0, verified true, reported `claude-opus-5-5`, response “ok”. No round used. |
 | Ceiling | None named. No paid services or purchases authorized beyond existing allowances. |
 | Usage at start | Codex account limit tool, 6% used in the 10,080-minute window, reset at 2026-12-21 23:36:18 UTC. |
@@ -88,6 +88,10 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 05:54:12 UTC · Confirmation returned verified claude-opus-5-5. All four repairs confirmed, two cautions under validation. No blocker reserve called · 180.7 active minutes · 10%.
 
+- 06:17:23 UTC · Release media and guides at 46a7f5b passed gate, scene, film and package. GitHub accepted the large file with a recommendation warning. Remote main verified. Closing T09, final checks and push due 06:35 UTC · 203.9 active minutes · 10%.
+
+- 06:19:00 UTC · Release candidate 4e3c55e. All plans done. Observe-mode assessment ready. Four receipts and the assessment retained. Final gate and tag follow · 205.5 active minutes · 10%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
@@ -136,25 +140,56 @@ The offset question is resolved. The editor aliases render_start to start, so in
 
 | | |
 |---|---|
-| How the run ended | complete; complete with limits the operator approved (their DC ids); or stopped (blocked, or at the ceiling), with each commitment not met and the last commit that passed the gate, or "no commit has passed the gate" |
-| Closeout written | YYYY-MM-DD HH:MM, from the clock as this row is written. The release comes after this commit, so no finish time is written here: the tag and the push carry their own, and the closing report gives the finish as read then |
-| Active time | minutes used against the ceiling, and the idle waits on the operator taken out |
-| Review | rounds used of the count; findings counted once: there from the start, regressions of a repair, repairs that were incomplete, faults in checks |
-| Release tag | `cyberpunk-alleyway-market-v1.0.0`, or none for a run that stopped |
-| Gate | the command and its result over the release candidate: the commit this closeout follows, with the product and the release file in place. It runs again over the closeout commit before the tag, and the closing report gives that result. For a run that stopped: the last gate result and its commit, or "no gate has passed"; there is no candidate, no further run and no tag |
-| Release checks | each check the design lists outside the gate, by its command, and its result over the release candidate; run again before the tag like the gate |
-| Evidence assessment | with the evidence harness only: the assessment's id and decision. Observe mode: it authorized nothing |
-| Usage at finish | the figure, where it was read and what it covers; a partial figure is called partial |
-| Build cost | the headline figures (elapsed and active time, API responses, output tokens, the metered cost or "not metered") and when they were taken; the tables are in `docs/BUILD.md`, "Build cost". A run that stopped before the release task gives the whole of it here |
-| Tools installed on the machine | |
+| How the run ended | Complete. All ten plans done. No approval change or blocker remains. |
+| Closeout written | 2026-12-16 06:19:37 UTC. The tag and push follow this record. |
+| Active time | 206.1 minutes at this reading, no named ceiling. Excluded 9 min 53 s of operator wait. |
+| Review | Claude Code verified claude-opus-5-5 twice. One discovery, one confirmation, no reserve. Four findings confirmed and addressed, two staging records and two check gaps. No incomplete repair or product regression. One missing-input reporting limitation in the new reference check. |
+| Release tag | `cyberpunk-alleyway-market-v1.0.0` |
+| Gate | Candidate `4e3c55e` passed `node scripts/gcg-evidence.mjs run gate` in 13.9 seconds, including ownership, clean construction and packaging. |
+| Release checks | `node scripts/gcg-evidence.mjs run scene`, `run film`, `run package` all passed. The first two receipts cover the unchanged artifact inputs from 46a7f5b. The package and gate ran again after the guide costs. All four run again on this closeout commit before tagging. |
+| Evidence assessment | [20261216T061839600Z-release-146101](verification/cyberpunk-alleyway-market-v1.0.0/20261216T061839600Z-release-146101.json) was ready in observe mode. It authorized nothing. |
+| Usage | Account-wide Codex weekly tool, 6% at start and 10% here. Includes other activity, excludes Claude. The linked response records identify gpt-6.3-astra for the orchestrator and all four workers. |
+| Build cost | Through 06:17:37 UTC, 3 h 33 min 59 s elapsed and 204.1 min active. 535 recorded Codex responses, 247,929 output tokens. No run-specific money meter. See [coverage and separate review estimates](BUILD.md#build-cost). |
+| Tools installed on the machine | None. Used existing applications, copied project scripts, added no production npm dependencies and changed no global settings. |
 
-**Design drift** (`git diff cyberpunk-alleyway-market-design-1 -- architecture.md`): the approved changes by
-their DC id, and the starting values that moved.
+**Design drift.** `git diff cyberpunk-alleyway-market-design-1 -- architecture.md` was empty. No DC. The ratified rider is in design 1. The 64 m street, nine samples, staged camera paths, deck offset and the clearance around the bowl refine planning values. The animated master has 10 moves of eight seconds, 9 one-second dissolves and 10 seconds at rest. The 14 bays, 57 people and eight vehicles share a 2,425-object Blender scene.
 
-**Verified, and how.**
+**Verified, and how.** I inspected the opening crossing, adjoining towers, projection, club, overhead turn and parked view on rendered and decoded images for R1. For R2 I checked the woks, bowls, components, sorted trays, decks, sleeves and reel windows. The post-polish merchant holds the tape in view. Reviewed poses, rain, rising steam, light, holograms, legibility, independent movement and all nine transition strips for R3–R5. The guide has a full-size gallery and an animated extract. R6 uses five attributed recordings with verified source bytes, cue levels and a master comparison. R7 includes a newcomer’s separate production-copy test, fresh Blender loads and actual film decodes, a checked package index and the verified private remote. The final transfer accepted the MP4 with a size recommendation warning. Checks were below ten minutes each. The twelve output reproductions plus an unbuildable module fixture are in [T00](../plans/T00-foundation.md#fault-ledger). No case inferred visual quality.
 
-**Not verified, and why.**
+The following is the harness output with its notes. Its scope is the listed obligations only.
 
-**Unfinished or uncertain.** Each with what would settle it.
+### Evidence: the release boundary
 
-**Waiting on the operator.**
+Observe mode: this assessment blocks nothing and authorizes nothing.
+Decision: ready (eligible: true)
+
+| Obligation | Requirement | Needed | Outcome | Evidence | Receipt | Notes |
+|---|---|---|---|---|---|---|
+| gate | - | yes | pass | current | 20261216T061812637Z-gate-465125 | the process exited 0; that is all a "process" check establishes; earlier: pass (20261216T031233239Z-gate-1f88d5), pass (20261216T033841679Z-gate-4894b7), pass (20261216T034409926Z-gate-a4ef3e), pass (20261216T043026405Z-gate-6636c2), pass (20261216T053435193Z-gate-fc7554), pass (20261216T055035551Z-gate-f1986d), pass (20261216T055644778Z-gate-411211) |
+| reopen | R7 | yes | pass | current | 20261216T055615035Z-scene-0940d6 | N1 |
+| actions | R3 | yes | pass | current | 20261216T055615035Z-scene-0940d6 | N1 |
+| cameras | R5 | yes | pass | current | 20261216T055615035Z-scene-0940d6 | N1 |
+| motion | R4 | yes | pass | current | 20261216T055623317Z-film-29a16b | N2 |
+| timing | R5 | yes | pass | current | 20261216T055623317Z-film-29a16b | N2 |
+| dissolves | R5 | yes | pass | current | 20261216T055623317Z-film-29a16b | N2 |
+| stereo | R6 | yes | pass | current | 20261216T055623317Z-film-29a16b | N2 |
+| bundle | R7 | yes | pass | current | 20261216T061827070Z-package-d5a14e | all 1 required cases passed; earlier: pass (20261216T055626493Z-package-df38d1) |
+
+Notes that rows of one receipt share, each printed once (Q a qualification, N a reason, H earlier receipts of the same check or obligation):
+
+Receipt 20261216T055615035Z-scene-0940d6:
+- N1 (all 3 rows of this receipt): all 3 required cases passed
+
+Receipt 20261216T055623317Z-film-29a16b:
+- N2 (all 4 rows of this receipt): all 4 required cases passed
+
+Requirements with an obligation: R7, R3, R5, R4, R6.
+Requirements with no obligation: R1, R2. Whether they were verified by hand is outside this assessment: see the design and the closeout.
+
+Assessment saved: .gcg/assessments/20261216T061839600Z-release-146101.json
+
+**Not verified, and why.** No human speaker test or physical Android device was available for this verification. No interactive viewport speed claim, cross-version Blender guarantee or run on a second computer. The numeric checks do not establish contact in every single pose. The last pass-by is offscreen. No case report should be inferred from a missing reference or an aborted check.
+
+**Unfinished or uncertain.** No missing delivery item. A human listen on the intended playback system would settle subjective balance. A physical mobile playback trial would settle device-specific decoding and legibility.
+
+**Waiting on the operator.** Nothing needed to play or edit. The repository stays private. Any project license, public distribution or change to the workspace index remains the owner’s choice.
