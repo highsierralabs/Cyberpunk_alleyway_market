@@ -1,7 +1,7 @@
 ---
 id: T05-effects
 title: Rain and projected light
-status: ready
+status: done
 depends_on: [T00]
 owns: [effects/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -45,11 +45,16 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 ## 8. Progress
 
 - [x] 2026-12-16 · Scope drafted before production.
-- [ ] Complete M1, M2 and acceptance after approval.
+- [x] Complete M1, M2 and acceptance after approval.
+
+- [x] 03:15 UTC · Read fixed contracts and aperture constraints. Keep gate contact clear and hero above the projection. Local deadline for first effects pass is 03:40 UTC.
+
+- [x] 03:20 UTC · Inspected the gate from street and high views, close jellyfish and VHS projections, plus ground weather at 1975. Replaced reverse-facing ghost lettering with a turquoise raster. Replaced restricted abs() with the native simple expression fabs(). Preview reported zero invalid drivers.
+- [x] 03:20 UTC · task-T05 passed, 694 new objects, 20261216T032013481Z-task-T05-5776d7. Animated holds verified in isolation only.
 
 ## 9. Surprises and discoveries
 
-None recorded yet.
+Blender accepted the scene but rejected abs in a restricted driver. The console and a driver validity check exposed it. Animated rings now resolve in a clean process.
 
 ## 10. Decision log
 
@@ -61,4 +66,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending.
+Gate, insect, three adverts, perpendicular blades, rain and capillary waves built. Verify contrast and actual pavement in assembled views. Isolated views leave out the other departments.
