@@ -84,6 +84,10 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 05:46:17 UTC · Discovery returned verified claude-opus-5-5, six reports under test. Set 06:00 UTC for check work, 06:16 for triage and bounded repair · 172.8 active minutes · 10%.
 
+- 05:51:29 UTC · One repair batch complete. Sending confirmation on 6bf0851 after gate 20261216T055035551Z-gate-f1986d. Timeout 900 s · 178.0 active minutes · 10%.
+
+- 05:54:12 UTC · Confirmation returned verified claude-opus-5-5. All four repairs confirmed, two cautions under validation. No blocker reserve called · 180.7 active minutes · 10%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
@@ -101,8 +105,11 @@ Approval requested about 02:56:30 UTC. After checking the evidence reference, wo
 |---|---|---|---|---|---|---|---|
 | Newcomer · testing only | 04:27–04:34 UTC | Separate original edit and scene only. Saw scene names and animation, no source, design, other findings, instructions or packaging | Fresh Codex tester | Inherited, unreported | Four observations. Late high angle and rings, VHS hands, timers and brief electronics customer. No playback or reopen failure | Verified visually and in display logic | Sent to T08 |
 | Discovery 1 | 05:35 UTC | 26ff2fa. Selected design, contracts, product, decoded preview, checks. No plans, findings, mix files or run log | Claude Code | claude-opus-5-5, verified | Six reports, CLI estimate $3.218664 for this review only | Four. Two discrepancies in descriptive staging data, two check gaps | 1e7c6b7 |
+| Confirmation 2 | 05:51 UTC | 6bf0851. Only four acted-on findings and their local context | Claude Code | claude-opus-5-5, verified | All four addressed. Checked two cautions. CLI estimate $0.6643558 for confirmation only | One check limitation if its required reference file is damaged. No product regression | No blocking repair |
 
 Discovery was read-only. No product runtime, listening or hands-on playback was available to the reviewer. I reproduced the coordinate differences and both weak checks. No movie or scene change was needed. The suggested script failure did not occur in Blender 5.2.2 with auto-execution explicitly disabled. Despite non-simple driver flags, the sampled rain, puddles, ad bubbles and tracking bar changed, with no auto-execution failure. The last pose looks into the alley, above and beyond both traffic lanes. The returning traffic is intentionally offscreen below the camera. Cars keep moving and the opening shows the crossing.
+
+The offset question is resolved. The editor aliases render_start to start, so incoming motion begins 12 frames ahead of its marker. Measured incoming weights on the nine actual decoded midpoints ranged from 0.491 to 0.529 by least squares against the two reduced plates. The film inspector requires its tracked reference JSON. A missing or malformed file may abort the command before a case report, so no result can be claimed in that state. The delivered reference is present, bound to the evidence and readable. No confirmation saw any earlier notes beyond its specified findings.
 
 ## Decisions made for the operator
 
@@ -111,6 +118,7 @@ Discovery was read-only. No product runtime, listening or hands-on playback was 
 | 2026-12-16 | The apartment permission refers to the available plural folder. Use only its construction helpers, techniques and credited sources as needed. | Design §9 |
 | 2026-12-16 | Stage the other independent departments on the orchestrator while three workers built the city, food and people. Integration still waits on all six. | T04–T06 |
 | 2026-12-16 | Use one-second dissolves with twelve extra animated frames on each side. | Ratified design §5 |
+| 2026-12-16 | Preserve the shot looking down the block. The closing pass-by is heard below the frame. Offset the VCR stack from the vendor to keep the tape visible. | T00 and T08 |
 
 ## Incidents
 
