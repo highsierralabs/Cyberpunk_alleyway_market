@@ -17,8 +17,8 @@ task branches are pushed.
 | Tag scheme | Annotated `cyberpunk-alleyway-market-design-<n>` and `cyberpunk-alleyway-market-vX.Y.Z` tags. Never move a tag. |
 | Line endings | LF-normalized (`* text=auto eol=lf`) |
 | Gate command | `node scripts/plans-check.mjs --unowned` before foundation. Then `node scripts/gcg-evidence.mjs run gate` including ownership checks, with release checks at delivery. |
-| Who pushes, and when | The orchestrator pushes approved design, gated milestones and release to the private origin. Further pushes require the owner’s request. |
-| A push publishes | Treated as yes, so the tree stays fit to publish. Nothing is public. |
+| Who pushes, and when | Only on the owner's request, after checks pass, to https://github.com/highsierralabs/Cyberpunk_alleyway_market |
+| A push publishes | Yes. Public safety scanning is enabled. |
 | Gate-then-amend | Off |
 | Parallel work | Shared tree with disjoint `owns` lists. The orchestrator holds RUN’s paths. |
 

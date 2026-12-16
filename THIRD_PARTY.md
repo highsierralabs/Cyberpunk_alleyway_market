@@ -20,4 +20,4 @@ The authorized apartment project also supplied construction helpers, the two-sca
 
 [Git_Governance](https://github.com/highsierralabs/Git_Governance) supplied the repository hooks and profile. The go-codex-go workflow supplied the plan and evidence tools. See [toolchain pins](toolchain.lock.json) and [the profile](docs/GOVERNANCE.md). Blender, FFmpeg, Node and Git are used as installed tools and are not bundled.
 
-No blanket license is granted for this project.
+The [MIT License](LICENSE) covers original project material. The recordings retain the terms listed above.

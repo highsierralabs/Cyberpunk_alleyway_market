@@ -193,3 +193,7 @@ Assessment saved: .gcg/assessments/20261216T061839600Z-release-146101.json
 **Unfinished or uncertain.** No missing delivery item. A human listen on the intended playback system would settle subjective balance. A physical mobile playback trial would settle device-specific decoding and legibility.
 
 **Waiting on the operator.** Nothing needed to play or edit. The repository stays private. Any project license, public distribution or change to the workspace index remains the owner’s choice.
+
+## Public release
+
+On 2026-12-16 the operator authorized public GitHub distribution under the MIT License. This supersedes the private release and licensing limits of the original build. Source recordings retain their existing terms. The films, scenes and existing release tags are unchanged.

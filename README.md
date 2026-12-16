@@ -55,4 +55,4 @@ The [Blender scene](delivery/Mercury%20Lane.blend) contains all 14 stalls and 57
 
 ## License
 
-No project license has been selected. The source recordings retain their [individual terms](THIRD_PARTY.md).
+The original code, documentation, artwork and film are available under the [MIT License](LICENSE). Source recordings retain their [individual terms](THIRD_PARTY.md).

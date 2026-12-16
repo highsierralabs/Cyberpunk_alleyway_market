@@ -46,7 +46,7 @@ Run your acceptance steps and task check, inspect what is visible or audible to 
 
 ## Git
 
-Main branch. Enable hooks in a fresh clone with `git config core.hooksPath .githooks`. LF text, path-scoped staging, printable ASCII imperative subjects up to 72 characters with `T02: `, `T02 M1: ` or `RUN: ` prefix. No AI attribution. Only the orchestrator writes git state, tags or pushes to the verified private origin after the gate. Never rewrite pushed history, use blanket staging or force-add ignored files. Scratch, Blender backups and raw evidence runs are ignored. See [governance](docs/GOVERNANCE.md).
+Main branch. Enable hooks in a fresh clone with `git config core.hooksPath .githooks`. LF text, path-scoped staging, printable ASCII imperative subjects up to 72 characters with `T02: `, `T02 M1: ` or `RUN: ` prefix. No AI attribution. Only the orchestrator writes git state, tags or pushes to the verified public origin on owner request after the gate. Never rewrite pushed history, use blanket staging or force-add ignored files. Scratch, Blender backups and raw evidence runs are ignored. See [governance](docs/GOVERNANCE.md).
 
 ## Sources
 

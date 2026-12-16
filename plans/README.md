@@ -1,5 +1,5 @@
 ---
-owns: [architecture.md, AGENTS.md, CLAUDE.md, docs/GOVERNANCE.md, docs/RUN_LOG.md, .gitattributes, .gitignore, .githooks/**, .gcg/contract.json, .gcg/open-items.json, docs/verification/**]
+owns: [LICENSE, architecture.md, AGENTS.md, CLAUDE.md, docs/GOVERNANCE.md, docs/RUN_LOG.md, .gitattributes, .gitignore, .githooks/**, .gcg/contract.json, .gcg/open-items.json, docs/verification/**]
 ---
 
 # Production plans
