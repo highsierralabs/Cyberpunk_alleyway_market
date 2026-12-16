@@ -10,7 +10,7 @@ Work in PowerShell from this repository. Only the orchestrator edits this guide,
 
 ### Build commands
 
-[O] Fixture, ownership, module previews, tasks T00–T06, runner status and foundation gate tested. [I] Production and final media commands await assembly. Use `contracts/README.md` for exact interfaces.
+[O] Fixture, ownership, module previews, tasks T00–T06, runner status and foundation gate tested. [O] Production build, separate scene inspection and timing rehearsal tested. [I] Final edit and packaging await the plates. Use `contracts/README.md` for exact interfaces.
 
 - `node scripts/build.mjs fixture` for a minimal render, `node scripts/build.mjs preview T02` for a food view and `node scripts/build.mjs production` for integration.
 - `node scripts/task.mjs T00` checks one plan. Once registered, use `node scripts/gcg-evidence.mjs run task-T00` or your own ID. Never write evidence records by hand.
@@ -23,6 +23,8 @@ Full go-codex-go with a single orchestrator, disjoint workers, a fresh productio
 ## Blender and Python
 
 [O] Blender 5.2.2 LTS ships Python 3.13.13. Run `& "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P <file>`. The binary is outside PATH. Use absolute scratch outputs calculated from the script. The framing proxy showed that a low view behind the gate hides the block. Start the final wide view high enough to see over the projection. A separate factory-startup process ran Cycles with OptiX and denoising on the RTX 4070 SUPER. [N] Look up shader nodes by type and use the compositing node group for glare. [O] Batch static geometry, avoid large per-frame Python callbacks and keep all saved animation native. Inspect API values in the installed runtime. Use the shared placement data for counter and hand contacts.
+
+[O] Production clears timeline markers only on its disposable render copy. A marker left there switches cameras halfway through the extra frames needed by the editor. Opening the native file follows the ten camera markers. The E2 dining view needs to look across the counter to show the bite. Room for the gate depends on both the final height and lens.
 
 ## Media
 
