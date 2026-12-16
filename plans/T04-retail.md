@@ -1,7 +1,7 @@
 ---
 id: T04-retail
 title: Electronic repair and video exchange
-status: ready
+status: done
 depends_on: [T00]
 owns: [retail/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -45,11 +45,15 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 ## 8. Progress
 
 - [x] 2026-12-16 · Scope drafted before production.
-- [ ] Complete M1, M2 and acceptance after approval.
+- [x] Complete M1, M2 and acceptance after approval.
+
+- [x] 03:20 UTC · Read the shared bay contracts and reviewed the visual language in the gate and cassette. Target 03:45 UTC for the retail pass.
+
+- [x] 03:26 UTC · Previewed W3 at 917 and E4 at 917 and 1040. The first tape arrangement repeated one design. Added distinct planets, peaks, waves, a club poster and a nova and corrected the wraparound sleeve index. Task-T04 passed with 350 retail objects in 0.24 s, 20261216T032555624Z-task-T04-01faf2.
 
 ## 9. Surprises and discoveries
 
-None recorded yet.
+The standard shot crops the CRT on the right. Slide the camera from loose shelves toward the screen and end wide enough to include both cassettes and deck.
 
 ## 10. Decision log
 
@@ -61,4 +65,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending.
+Five shops, sorted bins, test scope, terminals, rental stock and a moving CRT raster. W3 and E4 hand positions coordinated with cast. Final overlaps, motion continuity and apparent scale still need the full scene.
