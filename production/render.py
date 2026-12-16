@@ -12,7 +12,7 @@ s.render.resolution_percentage=40 if mode=='study' else 100
 s.render.use_persistent_data=True
 s.render.image_settings.file_format='JPEG'
 s.render.image_settings.quality=97
-s.cycles.samples=6
+s.cycles.samples=9
 s.cycles.use_adaptive_sampling=False
 s.cycles.max_bounces=3
 s.cycles.use_denoising=True

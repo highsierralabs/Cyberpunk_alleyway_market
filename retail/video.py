@@ -3,7 +3,30 @@ from math import pi,sin,cos,tau
 
 def tape_shop(s):
     k=s.k;B=s.box;D=s.disk;rng=s.r
-    def vcr(u,d,z,w):
+    def counter(u,d,z,w):
+        """Drive the running deck one digit at a time with native stepped keys."""
+        displays=[]
+        for sec in range(90):
+            mm,ss=divmod(31*60+7+sec,60)
+            displays.append('0:%02d:%02d'%(mm,ss))
+        for j,column in enumerate(zip(*displays)):
+            for glyph in sorted(set(column)):
+                pos=u+(j-3)*.0258*w
+                lamp=s.text(glyph,pos,d,z,w*.049,'ice')
+                if len(set(column))==1:continue
+                prev=None
+                for sec,ch in enumerate(column):
+                    on=float(ch==glyph)
+                    if on!=prev:
+                        lamp.scale=(on,)*3
+                        lamp.keyframe_insert('scale',frame=1+24*sec)
+                        prev=on
+                for layer in lamp.animation_data.action.layers:
+                    for strip in layer.strips:
+                        for bag in strip.channelbags:
+                            for fc in bag.fcurves:
+                                for point in fc.keyframe_points:point.interpolation='CONSTANT'
+    def vcr(u,d,z,w,playing=False):
         h=w*.207
         B(u,d,z+h*.49,w,.416,h*.91,'rubber')
         B(u,d-.194,z+h*.52,w,.053,h*.895,'grey')
@@ -11,7 +34,13 @@ def tape_shop(s):
         B(u-w*.167,d-.243,z+h*.58,w*.537,.026,h*.346,'dark')
         B(u-w*.167,d-.261,z+h*.426,w*.501,.016,.008,'alum')
         B(u+w*.241,d-.245,z+h*.645,w*.213,.022,h*.327,'dark')
-        if w>.69:s.text('0:31:47',u+w*.24,d-.261,z+h*.649,w*.047,'ice')
+        if playing:
+            counter(u+w*.24,d-.261,z+h*.649,w)
+        elif w>1:
+            s.text('STOP',u+w*.24,d-.261,z+h*.649,w*.047,'amber')
+        elif int(41*z)%3!=0:
+            text=['LP','--:--','12:00','SP'][int(z*11+u*8)%4]
+            s.text(text,u+w*.24,d-.261,z+h*.649,w*.047,'ice')
         for j in range(5):B(u+w*(.143+.05*j),d-.252,z+h*.293,w*.041,.032,h*.101,'alum' if j>0 else 'red')
         D(u+w*.435,d-.254,z+h*.537,.031*w,.029,'grey',12,True)
         B(u,d,z+h*.99,w*.893,.361,.01,'iron')
@@ -85,7 +114,8 @@ def tape_shop(s):
         s.text(title,u,d-.09,z+h*.811,w*.233,'white')
         B(u,d-.086,z+h*.149,w*.703,.012,h*.024,mark)
         s.text('V H S',u,d-.087,z+h*.079,.088*w,'bone')
-    for i in range(5):art(-1.386+.349*i,3.873,1.016,.313,i)
+    # Low counter display stops short of the seller’s hands. NOVA stays on the upper shelf.
+    for i in range(4):art(-1.437+.309*i,3.873,1.016,.274,i)
     # Reel pickup point y=33.8. The actor supplies the cassette it lifts.
     B(-1.8,3.491,1.099,.448,.302,.198,'face')
     B(-1.8,3.491,1.211,.464,.316,.032,'iron')
@@ -94,7 +124,7 @@ def tape_shop(s):
     for i in range(3):vhs(-1.155+i*.619,3.509,1.008,1.115)
     # Neon tube CRT on top of two decks.
     u=1.232;d=3.72;z=1.432
-    for j in range(2):vcr(u,d,1.004+j*.215,1.027)
+    for j in range(2):vcr(u,d,1.004+j*.215,1.027,playing=j==1)
     B(u,d,z+.429,1.084,.631,.84,'rubber')
     B(u,d-.32,z+.414,1.028,.064,.791,'grey')
     B(u-.058,d-.364,z+.441,.851,.065,.678,'iron')

@@ -18,7 +18,7 @@ def displays(k,iron,steel,brass,icy,coral,yellow,froth,tube):
         for j in range(3):halo((x,y,z+.028+.039*j),.44-j*.105,color,thick=.015)
         k.light('FX | projection spill',(x,y,z+.57),'54d9ff' if color==icy else 'fe408e',49,.65)
     # Medusa soda. Stacked bell rings and an undulating transparent skirt.
-    x,y,z=1.72,39.35,3.70
+    x,y,z=2.84,39.35,3.37
     station(x,y,z,magenta)
     med=k.pivot('FX | medusa',(x,y,z+2.15))
     med.driver_add('location',2).driver.expression=f'{z+2.15}+.139*sin(frame*.091)'

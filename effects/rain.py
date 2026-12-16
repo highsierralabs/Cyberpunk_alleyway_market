@@ -45,8 +45,8 @@ def shower(k):
             ob.driver_add('location',2).driver.expression='20.6-21.1*'+p
             ob.driver_add('location',0).driver.expression='-1.97+2.235*'+p
     k.group('FX | capillary waves')
-    silver=k.mat('FX | puddle edge','90c9ec',.13,.66,emit=.46)
-    crown=k.mat('FX | bead','b2e5f4',.11,.4,emit=.78)
+    silver=k.mat('FX | puddle edge','85b0d3',.19,.69,emit=.105)
+    crown=k.mat('FX | bead','9acbdf',.13,.51,emit=.364)
     # Morph rings radially in object space. A phase group contains unrelated centers.
     for j in range(18):
         samples=[]
@@ -62,13 +62,15 @@ def shower(k):
                 grade=-.115 if y<0 else 0
                 for shift in [0,.18]:
                     u=max(0,min(1,(t-shift)/(1-shift)))
-                    radius=r*(.012+.214*sqrt(u))
+                    radius=r*(.012+.153*sqrt(u))
                     w=(1-u)*.007*r if 0<u<1 else 0
                     for n in range(19):
                         angle=n*tau/18+a
                         for side in (-1,1):
-                            d=radius+side*w
-                            v.append((x+d*cos(angle),y+d*sin(angle),grade+.009+.0015*side))
+                            # Interrupted glints along the ripple, with no lit edge after decay.
+                            glint=max(.0,.4+.58*sin(3*angle+a)+.27*cos(7*angle-a))
+                            d=radius+side*w*glint
+                            v.append((x+d*cos(angle),y+d*sin(angle),grade+.006+.0015*side*glint*(1-u)))
                         p=len(v)-1
                         if n and t==0:
                             polys.append((p-3,p-2,p,p-1));indices.append(int(n%5==2))
