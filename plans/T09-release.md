@@ -49,6 +49,9 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 05:54 UTC · Two review rounds complete. Packaging deadline 06:19 UTC. Read both showcase templates and the local viewer examples. Use the film itself for pictures. No interface screenshot is applicable to a movie. Preserve reviewed bytes and put local cross-checks in the build guide.
 
+- [x] M1 · Copied the accepted scene and movie without re-encoding. Verified SHA-256 against the T08 candidate. Seven full HD JPEGs at 94, 804, 1002, 1258, 1367, 1631 and 2018, plus a 512 × 288, 99-frame, 8.25 s preview (9,916,514 bytes) from the film. Inspected every still and three GIF samples. No desktop UI is shown. No license added.
+- [x] M2 · The guide, build page, original recording links, reuse notices and index are in place. Registered task-T09 exited 0 in 20261216T055525711Z-task-T09-e7d7dc. Verify the three delivered-file commands on the committed candidate and the final gate after closeout.
+
 ## 9. Surprises and discoveries
 
 None recorded yet.
