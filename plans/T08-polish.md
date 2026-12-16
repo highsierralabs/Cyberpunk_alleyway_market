@@ -49,7 +49,11 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 ## 9. Surprises and discoveries
 
-The synthetic trial in §2 produced a busy window grid. Inspect the distant lights relative to the foreground in the first assembled frame.
+- First integrated proof, `.scratch/T00/rough/setA.jpg` and revision. The final composition looks down the block with the gate clear. Keep the club separated from the top edge. Inspect the landing at 1920 and the lit windows relative to the foreground.
+- At the tape counter in `.scratch/T00/revision/revis.jpg` one illustrated sleeve hides some of the merchant’s hands. Lower it or shift the rack if this persists in the production frames. Ensure the CRT and buyer each have screen time.
+- In the umbrella view the faces initially disappeared under the canopies. Warm and cool reflected shop light in the test restored them. Check it with the finished cast, including any walkers at frame edges.
+- The first flight over the roofs should feature the pulsing jellyfish before revealing the canopy patterns and groups below. Check that the change in viewing angle feels intentional.
+- Check the late kitchen close-up against the first provisional plate to avoid clipping the tall bun or the flame.
 
 ## 10. Decision log
 
