@@ -1,7 +1,7 @@
 ---
 id: T00-foundation
 title: Foundation and common clock
-status: in-progress
+status: done
 depends_on: []
 owns: [scripts/**, kit/**, contracts/**, tests/**, package.json, package-lock.json, toolchain.lock.json]
 reads: [architecture.md, AGENTS.md]
@@ -45,10 +45,12 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 ## 8. Progress
 
 - [x] 2026-12-16 · Scope drafted before production. Toolchain pinned and planning scripts copied.
-- [ ] Complete M1, M2 and acceptance after approval.
+- [x] Complete M1, M2 and acceptance after approval.
 
 - [x] 03:10 UTC · Built and inspected the isolated wok and gate. A first hero framing masked the whole block. Raising the eye to 13.7 m cleared the view. Before registration, the task and gate rejected an incorrectly transcribed plan-tool digest. Matched both scripts to the installed bytes and regenerated that pin. Task and fixture gate passed in 3.3 s.
 - [x] 03:11 UTC · Added checks for native camera and pose motion, decoded film, distributed transitions, audio and release packaging. Full verification awaits production media. Check authoring deadline for this unit is 03:18 UTC. No failed product repairs.
+
+- [x] 03:12 UTC · Registered check task-T00 passed, receipt 20261216T031206766Z-task-T00-812bda. Plans and gate exercised. Only downstream production can supply real release artifacts.
 
 ## 9. Surprises and discoveries
 
@@ -64,4 +66,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending.
+Foundation and isolated previews work. Cut and contact contracts frozen. Negative media cases are reserved for actual integrated outputs before review.
