@@ -66,7 +66,9 @@
         "effects/**",
         "production/**",
         "scripts/inspect.mjs",
-        "sound/**"
+        "sound/**",
+        "tests/joins.json",
+        "tests/reference.mjs"
       ]
     },
     "package": {
