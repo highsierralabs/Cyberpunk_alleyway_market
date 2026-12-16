@@ -49,13 +49,15 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 
 - [x] 03:38 UTC · Accepted all dependencies. Rough staging covered 30 sample views. Corrected dining profile, VHS screen width and umbrella bounce in studies. Production render deadline 06:15 UTC. Check-only target 10 minutes for this stage.
 
+- [x] 03:42 UTC · M1. Saved 2,407 objects in a 19,221,549-byte compressed scene. Reopened it with `node scripts/inspect.mjs scene .scratch/T07`. All three actions had five distinct samples, ten camera markers passed through frame 2160 and no external image was unresolved. Inspected thirty reopened views in `study/` and all nine midpoints of the timing rehearsal. A six-sample 1080p sequence is rendering, with the first street frames near 1.1 s each after startup. `node production/edit.mjs --timing` produced 2,160 rehearsal frames and 90 seconds of stereo. The rehearsal uses static views only and is excluded from acceptance.
+
 ## 9. Surprises and discoveries
 
-None recorded yet.
+The opposite side of the counter reveals the noodles reaching the mouth. The first VHS feature needs a wider lens than the contact preview. At the high stop the gate now lies below the club, centered between foreground blade signs.
 
 ## 10. Decision log
 
-2026-12-16 · Follow the shared clock and ownership split to allow isolated checks.
+2026-12-16 · Retain independent native camera actions across the overlaps. Strip markers only in the disposable render process. Use six fixed samples with spatial denoising and mild temporal filtering. Hash the scene, render script and shot contract into the scratch path so a partial queue can resume safely. Adapted Cycles setup, atmospheric compositor and FFmpeg edit from the offered apartment project.
 
 ## 11. Contract change requests
 
