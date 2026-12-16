@@ -9,7 +9,7 @@ This is the orchestrator’s record of the go-codex-go run. Read the [design](..
 | Started | 2026-12-16 02:43:38 UTC, 15 December 18:43:38 Pacific |
 | Mode | Full as requested for a multi-department animation. Observe-mode evidence harness enabled. |
 | Main session model | Codex, GPT-6 family. Exact runtime variant and effort unreported. |
-| Subagent models | No workers yet. Session default planned. |
+| Subagent models | The three parallel department workers used inherited session settings. Exact runtime variant unreported. |
 | Review count | One discovery, confirmation after changes and a blocker-only reserve. Claude Code probe exited 0, verified true, reported `claude-opus-5-5`, response “ok”. No round used. |
 | Ceiling | None named. No paid services or purchases authorized beyond existing allowances. |
 | Usage at start | Codex account limit tool, 6% used in the 10,080-minute window, reset at 2026-12-21 23:36:18 UTC. |
@@ -60,6 +60,14 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 03:12:30 UTC · Foundation frozen, preview fixture checked, evidence contract registered and departments reconciled · 19.0 active minutes · 7%.
 
+- 03:15:23 UTC · T06 stereo mix verified. Independent sound work ran alongside city, food and cast after T00 · 21.9 active minutes · 7%.
+
+- 03:20:41 UTC · Effects inspected and accepted. Starting retail alongside the three workers · 27.2 active minutes · 7%.
+
+- 03:26:17 UTC · T04 shop previews and component check passed. Independent departments T04–06 filled available time during the first wave · 32.8 active minutes · 8%.
+
+- 03:34:11 UTC · T02 worker accepted after own T02 run 20261216T033318923Z-task-T02-2c7311. Ten blocking views and lighting revisions inspected · 40.7 active minutes · 9%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
@@ -81,13 +89,14 @@ Approval requested about 02:56:30 UTC. After checking the evidence reference, wo
 | Date | Decision | Where it is recorded |
 |---|---|---|
 | 2026-12-16 | The apartment permission refers to the available plural folder. Use only its construction helpers, techniques and credited sources as needed. | Design §9 |
+| 2026-12-16 | Stage the other independent departments on the orchestrator while three workers built the city, food and people. Integration still waits on all six. | T04–T06 |
+| 2026-12-16 | Use one-second dissolves with twelve extra animated frames on each side. | Ratified design §5 |
 
 ## Incidents
 
 | Id | When | What happened | What it cost | How it stands |
 |---|---|---|---|---|
 | I-01 | 02:49:51 UTC | An inline shell command to write this log was rejected before execution. No specific cause was returned. | One failed invocation. No file was written. | Used a direct text patch for the log. |
-
 | I-02 | 03:10:14 UTC | A transcribed plan-tool digest failed the new pin check. | Two failed pre-registration commands, under a minute. | Matched both files to their installed sources and generated the correct lock value. Task and gate passed. |
 
 ## Resumptions
