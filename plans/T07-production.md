@@ -1,7 +1,7 @@
 ---
 id: T07-production
 title: Direction, assembly and motion picture
-status: in-progress
+status: done
 depends_on: [T01, T02, T03, T04, T05, T06]
 owns: [production/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -45,11 +45,14 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 ## 8. Progress
 
 - [x] 2026-12-16 · Scope drafted before production.
-- [ ] Complete M1, M2 and acceptance after approval.
+- [x] Complete M1, M2 and acceptance after approval.
 
 - [x] 03:38 UTC · Accepted all dependencies. Rough staging covered 30 sample views. Corrected dining profile, VHS screen width and umbrella bounce in studies. Production render deadline 06:15 UTC. Check-only target 10 minutes for this stage.
 
 - [x] 03:42 UTC · M1. Saved 2,407 objects in a 19,221,549-byte compressed scene. Reopened it with `node scripts/inspect.mjs scene .scratch/T07`. All three actions had five distinct samples, ten camera markers passed through frame 2160 and no external image was unresolved. Inspected thirty reopened views in `study/` and all nine midpoints of the timing rehearsal. A six-sample 1080p sequence is rendering, with the first street frames near 1.1 s each after startup. `node production/edit.mjs --timing` produced 2,160 rehearsal frames and 90 seconds of stereo. The rehearsal uses static views only and is excluded from acceptance.
+
+- [x] 04:30 UTC · M2. Blender background render completed 2,376 plates in 2,681.75 s by the queue clock. Encoded 2,160 frames in 90.000 s. Reopened, decoded and inspected the actual film, the landing and all nine blend strips. The production copy supplied separately to the tester has the same hashes. Isolated fault results are in T00.
+- [x] First accepted hashes before polish, SHA-256. Blender `8b54eb9f8f8b9de79cab39227e13f516cb7e0e7ad21ad765b4a556e653a4d222`. MP4 `44ba6e5812e784291bdab8a3eaa6a211cf6c39101f08df7800525bffc2fde36c`. Keep those copies while finishing the approved polish.
 
 ## 9. Surprises and discoveries
 
@@ -65,4 +68,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending.
+Passed `node scripts/gcg-evidence.mjs run task-T07`, receipt 20261216T042632324Z-task-T07-f579a7 and after tightening internal motion sampling 20261216T042950533Z-task-T07-0bf99e. Inspected interval samples in the 10 camera sequences, the actual MP4 at each transition plus adjacent endpoints, a reduced gallery and a full-resolution parked frame. Positions 1921 to 2160 are locked in the native file. Mean luma changes of 3.18–3.77 over sampled hold pairs show the world remains live. The AAC comparison produced relative squared error 0.000986. The track was measured, with no human listening. Seller hand visibility in Rewind and the jellyfish near the far club lettering go to polish. No broken behavior under repair.
