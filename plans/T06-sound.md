@@ -1,7 +1,7 @@
 ---
 id: T06-sound
 title: The market heard from five distances
-status: ready
+status: done
 depends_on: [T00]
 owns: [sound/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -45,13 +45,18 @@ Rebuild to an empty task scratch location from a fresh process. Preserve accepte
 ## 8. Progress
 
 - [x] 2026-12-16 · Scope drafted before production.
-- [ ] Complete M1, M2 and acceptance after approval.
+- [x] Complete M1, M2 and acceptance after approval.
+
+- [x] 03:13–03:15 UTC · Five files checked against recording pages and stored with author, terms, source and hashes. Four sections of the wok overlap smoothly. Two street excerpts carry directional passes. Tested full decode and inspected stereo waveform and cue levels.
+- [x] 03:15 UTC · task-T06 passed with 20261216T031503663Z-task-T06-0046a6. Midpoint high-frequency energy peaks in the wok shot (8 s band summaries above 5.5 kHz, −31.1 dB). Club shot reaches −22.1 dB in the double 160 Hz low-pass measurement vs −38 dB at VHS. Those are mixed signals, not isolated sources.
 
 ## 9. Surprises and discoveries
 
-None recorded yet.
+The strongest pass in the street excerpt starts near 29 seconds. It now crosses the opening image with a moving stereo pan.
 
 ## 10. Decision log
+
+2026-12-16 · Smooth raised-cosine transitions lead picture changes. The distant club is filtered in two bands and gains low mids near its entrance.
 
 2026-12-16 · Follow the shared clock and ownership split to allow isolated checks.
 
@@ -61,4 +66,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending.
+A 90.000 s, 48 kHz stereo FLAC with integrated loudness −19.7 LUFS and measured true peak −2.0 dBFS. No human speaker test. Final AAC comparison remains with T07.

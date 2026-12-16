@@ -1,0 +1,71 @@
+[
+  {
+    "stem": "rain",
+    "file": "sound/recordings/rain.flac",
+    "author": "kvgarlic",
+    "terms": "CC0 1.0",
+    "offset": 17,
+    "sha256": "484ed77b2c4c6570a33e1a62ad81330670b907fd9de1ec20f2039a38c5550257",
+    "filter": "highpass=f=190,lowpass=f=13300,alimiter=limit=0.65:level=false:latency=1",
+    "url": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+    "accessed": "2026-12-15",
+    "duration": 90,
+    "original": "Light_Rain_Distant_Thunder_July_5th_2016.wav",
+    "original_sha256": "aa85a4aa26b261b8d8d9da52df3cb1c7f09aa86f5253e835ff5e15513e2451cb",
+    "source_note": "Prepared field excerpt from the authorized apartment project. Original hash from its source manifest."
+  },
+  {
+    "stem": "crowd",
+    "file": "sound/recordings/crowd.flac",
+    "author": "Marble Toast",
+    "terms": "CC0 1.0",
+    "offset": 437,
+    "sha256": "c28b88c0e0c48346e76f61abff74293beee9222ccd820280250892085d4211e0",
+    "filter": "asetpts=N/SR/TB,highpass=f=120,lowpass=f=8200,volume=-3dB",
+    "url": "https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg",
+    "accessed": "2026-12-15",
+    "duration": 90,
+    "original": "Cafe_ambiance.ogg",
+    "original_sha256": "6360791fdcee1f64638f0fc9abd6d2c7a1aa75fd3d2b80033170a02d025099dc",
+    "source_note": "Prepared field excerpt from the authorized apartment project. Original hash from its source manifest."
+  },
+  {
+    "stem": "wok",
+    "file": "sound/recordings/wok.mp3",
+    "original": "frying rice on a wok.wav",
+    "url": "https://freesound.org/people/soundofsong/sounds/679946/",
+    "download": "https://cdn.freesound.org/previews/679/679946_9782868-hq.mp3",
+    "author": "soundofsong",
+    "terms": "CC0 1.0",
+    "sha256": "9e42c4bade240a8372644f723469ffc0bc911b6105d7e55db46e1c1aab4cacda",
+    "accessed": "2026-12-15",
+    "source_note": "Public HQ MP3 preview of the recording, 26.735 s. Crossfaded sections and EQ in mix.mjs."
+  },
+  {
+    "stem": "traffic",
+    "file": "sound/recordings/traffic.flac",
+    "author": "cori",
+    "terms": "public domain",
+    "offset": 174,
+    "sha256": "caf1d3b9183207894484ec274feefc617fb5caf37f1765154652b4ee7799bca6",
+    "filter": "highpass=f=42,lowpass=f=2150,acompressor=threshold=0.047:ratio=2:attack=90:release=650",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+    "accessed": "2026-12-15",
+    "duration": 90,
+    "original": "Sunday_in_the_city_street_noise1.ogg",
+    "original_sha256": "50e5eb59b296580340898f16e737f826a9fd7fef6fc45b07bb3e0318a9e58495",
+    "source_note": "Prepared field excerpt from the authorized apartment project. Original hash from its source manifest."
+  },
+  {
+    "stem": "club",
+    "file": "sound/recordings/slampe.ogg",
+    "original": "Slampe - Synthwave House",
+    "url": "https://opengameart.org/content/slampe-synthwave-house",
+    "download": "https://opengameart.org/sites/default/files/slampe_0.ogg",
+    "author": "Fupi",
+    "terms": "CC0 1.0",
+    "sha256": "9953b5f9a16c7a6b54d6ed2bea662006997b43a6946b269b7023c7c9d6929853",
+    "accessed": "2026-12-15",
+    "source_note": "Original Ogg. Use a 90-second passage starting at 18.55 s, with wall filtering and short reflections."
+  }
+]
