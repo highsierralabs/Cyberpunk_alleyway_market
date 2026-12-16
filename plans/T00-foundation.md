@@ -69,3 +69,14 @@ None.
 ## 12. Outcomes and retrospective
 
 Foundation and isolated previews work. Cut and contact contracts frozen. Negative media cases are reserved for actual integrated outputs before review.
+
+### Fault ledger
+
+All planted faults used throwaway copies outside the repository. Controls ran first. These are demonstrations of sensitivity, separate from the receipts on the delivered product.
+
+| Path | Fault | Expected | Observed | Still needs inspection |
+|---|---|---|---|---|
+| R2 module construction | Empty retail entry point in isolated archive | T04 module execution | Passed before, then exit 1 on missing meshes | Recognizable goods in picture |
+| R3 native gestures | Clear animation on the cooks’ forearms and ancestors, leave role markers and scene intact | actions | Five samples became one. Exit 1, other cases passed | Contacts and visibility |
+| R5 native lens | Add a 3 mm lens change at 2048 without disturbing markers | cameras | Exit 1. Detected departure at 1921, other cases passed | How the pullback feels |
+| R7 file portability | Connect a missing external palette map to a material in a saved scene | reopen | Exit 1 on the unresolved image only | Other Blender versions |
