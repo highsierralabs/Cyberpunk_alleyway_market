@@ -67,4 +67,40 @@ node scripts/gcg-evidence.mjs status
 
 ## Build cost
 
-Filled in at the closeout.
+Figures through 06:17:37 UTC on 16 December 2026, after the media upload and before the accounting commit, final checks, evidence retention, tag and last push.
+
+| | |
+|---|---|
+| Started | 2026-12-16 02:43:38 UTC |
+| Elapsed | 3 h 33 min 59 s |
+| Active time | 204.1 minutes with no named ceiling. Excludes 9 min 53 s of idle approval wait. |
+| Operator | Two opening questions answered within about five minutes while trials continued. Approval followed about ten minutes after the design, with a rider requiring dissolves. No further questions. |
+| Models | gpt-6.3-astra for direction, city, food, cast and independent use, per linked usage records. Claude Code reported claude-opus-5-5 twice. |
+| API responses | 535 recorded Codex responses |
+| Output tokens | 247,929 |
+| Input tokens | 897,083 uncached and 65,037,333 cached |
+| Metered cost | Not metered |
+| Coverage | Main Codex thread and four linked workers through the cutoff. The Claude CLI estimated USD 3.218664 for discovery and USD 0.6643558 for confirmation. These estimates cover review alone and are not invoices. |
+| Weekly meter | Codex account window rose from 6% to 10%, reset due 21 December at 23:36:18 UTC. Other work can affect it. |
+
+| Stage | Active minutes | Scope |
+|---|---:|---|
+| Opening and design | 13.0 | Hardware trial, sound provenance, private setup, plans and approval |
+| Foundation | 6.0 | Contracts, fixtures, verification and registration |
+| Parallel departments | 26.1 | City, kitchens, people, retail, rain, sound and rough staging |
+| Integration and checks | 48.6 | First camera assembly, render, edit, decodes and control copies |
+| Independent use | 6.8 | Tester with isolated media, overlapping output faults and check repair |
+| Polish | 60.5 | Retain the first cut, restage, render all plates again, encode and inspect |
+| Review and repairs | 19.7 | Two Claude rounds, checks against the media and one repair batch |
+| Release through cutoff | 23.4 | Package, preview, guides, tests, upload and private branch verification |
+
+| Agent | Model | API responses | Uncached input | Cached input | Output | Of which reasoning | First to last response |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Main | gpt-6.3-astra | 321 | 444,449 | 48,259,910 | 122,343 | 15,313 | 214 min |
+| City | gpt-6.3-astra | 59 | 134,428 | 4,746,455 | 41,656 | 8,385 | 23 min |
+| Kitchens | gpt-6.3-astra | 50 | 98,068 | 3,426,582 | 39,704 | 6,017 | 20 min |
+| Cast | gpt-6.3-astra | 66 | 130,822 | 6,387,167 | 38,484 | 9,820 | 23 min |
+| Independent tester | gpt-6.3-astra | 39 | 89,316 | 2,217,219 | 5,742 | 946 | 6 min |
+| **All agents** | gpt-6.3-astra | 535 | 897,083 | 65,037,333 | 247,929 | 40,481 | |
+
+**How to read these figures.** Codex’s build-cost tool summed distinct recorded responses in the requested window. Stage times use the wall clock and are rounded. Worker spans overlap each other. Rendering and upload count toward elapsed time. Token counts omit Claude, energy, computing and network costs, and activity after the cutoff. The weekly account meter cannot establish a project cost.

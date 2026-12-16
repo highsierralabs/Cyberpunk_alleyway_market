@@ -43,7 +43,15 @@ The [Blender scene](delivery/Mercury%20Lane.blend) contains all 14 stalls and 57
 
 ## Build cost
 
-Filled in at the closeout.
+| | |
+|---|---|
+| Time | 3 h 34 min elapsed through the accounting cutoff, 3 h 24 min active |
+| Operator | Answered two opening questions and approved the design with a dissolve requirement. No further decisions requested. |
+| Contributors | One gpt-6.3-astra orchestrator and four gpt-6.3-astra workers. Claude Code with claude-opus-5-5 reviewed twice. |
+| Output | 247,929 output tokens over 535 recorded Codex responses, excluding Claude and the remaining closeout |
+| Metered cost | Not metered. The reviewer reported separate estimates. |
+
+[Detailed figures and coverage](docs/BUILD.md#build-cost)
 
 ## License
 
