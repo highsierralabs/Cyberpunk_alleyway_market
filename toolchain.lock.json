@@ -1,0 +1,15 @@
+{
+  "platform": "win32-x64",
+  "blender": "5.2.2 LTS",
+  "blender_build": "d13f752e3b9c",
+  "python_embedded": "3.13.13",
+  "node": "24.14.1",
+  "npm": "11.11.0",
+  "ffmpeg": "9.0.2-full_build-www.gyan.dev",
+  "ffprobe": "9.0.2-full_build-www.gyan.dev",
+  "evidence": "0.4.0",
+  "sha256": {
+    "scripts/gcg-evidence.mjs": "266b53606346cde9a19bf4c07ca1e1983ddcb37dad75c2c65541bfa471869c1c",
+    "scripts/plans-check.mjs": "3201c299c8f356aa2ea416896610bcd10efef4c3ffdbee16b8d2a372c4db97239"
+  }
+}
