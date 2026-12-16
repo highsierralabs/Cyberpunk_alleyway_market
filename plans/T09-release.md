@@ -1,0 +1,64 @@
+---
+id: T09-release
+title: Private release and viewing guide
+status: draft
+depends_on: [T08]
+owns: [delivery/**, README.md, docs/BUILD.md, docs/screenshots/**, THIRD_PARTY.md]
+reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
+updated: 2026-12-16
+---
+
+# T09 · Private release and viewing guide
+
+## 1. Purpose
+
+Let a visitor play the finished film first, open the editable scene, and find accurate credits, verification limits and rebuild instructions.
+
+## 2. Context and orientation
+
+Read the design’s proposed cut in §3, requirements in §1 and evidence obligations in §6. Start after T08 and use the published layout and timing. The orchestrator schedules access to the shared GPU.
+
+## 3. Scope
+
+Write only `delivery/**`, `README.md`, `docs/BUILD.md`, `docs/screenshots/**`, `THIRD_PARTY.md` and this plan. Keep scratch in `.scratch/T09/`. Report other defects to the orchestrator.
+
+## 4. Interfaces
+
+Consume the shared spatial and timing interfaces in `contracts/block.json` and `contracts/cut.json` and the kit API described in §4. Request additions through T00.
+
+## 5. Plan of work
+
+M1 · Package the reviewed candidate, confirm media hashes and size, and extract a hero, varied full-size examples and a compact moving sample from the final encode. Check all image and guide links. Use the workflow showcase and build templates.
+
+M2 · Write a visitor-first README, build notes, notices and known limits. Reserve cost sections for the orchestrator. Verify release artifacts in place before closing the plan. The orchestrator retains evidence and handles tags and private pushes.
+
+## 6. Validation and acceptance
+
+Check every link and inspect all preview media. Require green gate and release checks on the tree with the actual scene and movie. Do not change reviewed art, invent a licence or expose any private inputs.
+
+Once registered, require exit 0 from `node scripts/gcg-evidence.mjs run task-T09` and record the receipt. Mark any remaining visual or listening judgements explicitly.
+
+## 7. Idempotence and recovery
+
+Rebuild to an empty task scratch location from a fresh process. Preserve accepted artifacts until the replacement passes. Keep failed repair counts across restarts.
+
+## 8. Progress
+
+- [x] 2026-12-16 · Scope drafted before production.
+- [ ] Complete M1, M2 and acceptance after approval.
+
+## 9. Surprises and discoveries
+
+None recorded yet.
+
+## 10. Decision log
+
+2026-12-16 · Follow the shared clock and ownership split to allow isolated checks.
+
+## 11. Contract change requests
+
+None.
+
+## 12. Outcomes and retrospective
+
+Pending.

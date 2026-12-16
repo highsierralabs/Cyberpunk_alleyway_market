@@ -1,0 +1,64 @@
+---
+id: T00-foundation
+title: Foundation and common clock
+status: draft
+depends_on: []
+owns: [scripts/**, kit/**, contracts/**, tests/**, package.json, package-lock.json, toolchain.lock.json]
+reads: [architecture.md, AGENTS.md]
+updated: 2026-12-16
+---
+
+# T00 · Foundation and common clock
+
+## 1. Purpose
+
+Give every artist the same scale, lighting test, contact points, scene clock and recoverable build commands.
+
+## 2. Context and orientation
+
+Read the design’s proposed cut in §3, requirements in §1 and evidence obligations in §6. The read-only apartment kit and the four-frame feasibility trial establish a starting point.
+
+## 3. Scope
+
+Write only `scripts/**`, `kit/**`, `contracts/**`, `tests/**`, `package.json`, `package-lock.json`, `toolchain.lock.json` and this plan. Keep scratch in `.scratch/T00/`. Report other defects to the orchestrator.
+
+## 4. Interfaces
+
+Define the shared spatial and timing interfaces in `contracts/block.json` and `contracts/cut.json` and the kit API described in §4. Freeze the public surface before the first wave.
+
+## 5. Plan of work
+
+M1 · Freeze the spatial contract. Mark opposite curbs, projection volume, service bays, customer and vendor hands, sight lines, stool heights and weather exclusions. Show the hardest food handoff and last camera path with a proxy render. Provide shared material, shape, batching, camera, loop and label helpers. Credit any adapted apartment kit code.
+
+M2 · Add isolated preview and task commands, the wave gate and artifact checks. Separate input sets, keep qualification text, and exercise a good and a broken fixture. Register scene, film, package, gate and each task with the orchestrator. Prove all cases can fail by integration.
+
+## 6. Validation and acceptance
+
+A clean isolated fixture renders from scratch. Run ownership, task, gate and available build commands. Record which production steps await content. Check report subjects and input sets against §6. Keep a fault ledger here.
+
+Run `node scripts/task.mjs T00` before registration. Once registered, require exit 0 from `node scripts/gcg-evidence.mjs run task-T00` and record the receipt. Mark any remaining visual or listening judgements explicitly.
+
+## 7. Idempotence and recovery
+
+Rebuild to an empty task scratch location from a fresh process. Preserve accepted artifacts until the replacement passes. Keep failed repair counts across restarts.
+
+## 8. Progress
+
+- [x] 2026-12-16 · Scope drafted before production. Toolchain pinned and planning scripts copied.
+- [ ] Complete M1, M2 and acceptance after approval.
+
+## 9. Surprises and discoveries
+
+None recorded yet.
+
+## 10. Decision log
+
+2026-12-16 · Follow the shared clock and ownership split to allow isolated checks.
+
+## 11. Contract change requests
+
+None.
+
+## 12. Outcomes and retrospective
+
+Pending.

@@ -48,6 +48,9 @@ This is the orchestrator’s record of the go-codex-go run. Read the [design](..
 - 02:43:38 UTC · Kickoff · 0 active minutes · 6% at first reading.
 - 02:48:40 UTC · Opening answers received, rendering trial complete · 5.0 active minutes · 7%.
 - 02:49:51 UTC · Private origin verified, tracking policy and hooks committed · 6.2 active minutes · 7%.
+- 02:51:21 UTC · Stack pinned and five-source encoding trial complete · 7.7 active minutes · 7%.
+- 02:53:40 UTC · Architecture drafted · 10.0 active minutes · 7%.
+- 02:56:07 UTC · Ten-plan ownership check passed · 12.5 active minutes · 7%.
 
 **Waits on the operator**
 
