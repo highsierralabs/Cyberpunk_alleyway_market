@@ -76,6 +76,10 @@ Dissolves are part of ratified design 1, recorded in R5 and §§5, 6 and 9.
 
 - 04:31:10 UTC · Eleven fault demonstrations on isolated copies complete. One sampling gap fixed. Gate 20261216T043026405Z-gate-6636c2 passed in 13.7 s. Pushed through 296c4dd · 97.7 active minutes · 9%.
 
+- 04:34:01 UTC · Newcomer test returned with no incident. Starting T08 alone · 100.5 active minutes · 9%.
+
+- 05:34:30 UTC · Solo polish complete with 2,425 objects and a new 2,376-plate render. T08 passed. Preparing a clean review export · 161.0 active minutes · 10%.
+
 **Waits on the operator**
 
 Opening questions sent about 02:44 UTC, answered by 02:48:40 UTC. Source checks and hardware trials continued. No idle time deducted.
@@ -91,7 +95,7 @@ Approval requested about 02:56:30 UTC. After checking the evidence reference, wo
 
 | Round | When | What was reviewed | Reviewer | Model as reported | Findings | Confirmed | Fixed in |
 |---|---|---|---|---|---|---|---|
-| Newcomer · testing only | 04:27 UTC | Isolated copies of the first 90 s MP4 and editable scene only | Fresh Codex tester | Inherited, unreported | In progress | Pending | Pending |
+| Newcomer · testing only | 04:27–04:34 UTC | Separate original edit and scene only. Saw scene names and animation, no source, design, other findings, instructions or packaging | Fresh Codex tester | Inherited, unreported | Four observations. Late high angle and rings, VHS hands, timers and brief electronics customer. No playback or reopen failure | Verified visually and in display logic | Sent to T08 |
 
 ## Decisions made for the operator
 
