@@ -2,7 +2,7 @@
   "name": "cyberpunk-alleyway-market",
   "version": "1.0.0",
   "private": true,
-  "description": "After Rain • an animated alley market, built locally in Blender",
+  "description": "Mercury Lane, an animated alley market built locally in Blender",
   "type": "module",
   "engines": {
     "node": "24.14.1"
